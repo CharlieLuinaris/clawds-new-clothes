@@ -772,7 +772,7 @@ function pose(id,frame,opts={}){
 // ── 一支动作一个文件（states/<id>.cjs） ──
 // 她要「好多好多」新动作，往后一批一批画、好几个人同时画。都往上面那条 if 链里加的话，两个人各加一支就撞在同一段、同一个 STATES 数组上，
 // 引擎里按 id 画道具的那一串 if、check-art 里按 id 的不变量也一样。所以新动作一支住一个文件：姿势、自己的道具和特效、补色、检查白名单
-// 都在那一个文件里，画的人只碰自己那一份。这里启动时按文件名顺序把它们读进来，接在四十个老动作后面；
+// 都在那一个文件里，画的人只碰自己那一份。这里启动时一批接一批把它们读进来（模块写 batch，不写是第一批；同一批里按文件名），接在四十个老动作后面；
 // 老动作一行不搬——states/ 里没有正式文件（_ 开头的草稿和模板不算）时，导出来的东西和以前逐字节相同。
 const fs=require('node:fs'),path=require('node:path');
 const STATES_DIR=path.join(__dirname,'states');
@@ -810,7 +810,7 @@ function frameSet(list,frames,fail,key){
 function registerState(mod,{file=null,draft=false}={}){
  const fail=msg=>{throw Error(`${file||'states 模块'}：${msg}`);};
  if(!mod||typeof mod!=='object')fail('要 module.exports 一个对象（照 states/_template.cjs 抄）');
- const {id,label,frames,pose:poseFn,paint,palette,group='core',ms,keyframes,segments,handoff,seamStep,stickerFrame,check={}}=mod;
+ const {id,label,frames,pose:poseFn,paint,palette,group='core',ms,keyframes,segments,handoff,seamStep,stickerFrame,beatFrames,batch,check={}}=mod;
  if(typeof id!=='string'||!STATE_ID.test(id))fail(`id 要是小写英文、用 - 连起来（比如 sign-yes），拿到的是 ${JSON.stringify(id)}`);
  // 正式文件的名字就是 id：两个人各画一支，撞名在拿文件的那一刻就撞出来，不会等到导出时一支把另一支的 gif 盖掉
  if(file&&!draft&&path.basename(file)!==`${id}.cjs`)fail(`文件名要和 id 一样：id 是 ${id}，文件就叫 states/${id}.cjs`);
@@ -838,13 +838,22 @@ function registerState(mod,{file=null,draft=false}={}){
  // 写了就进 manifest，以后 --stickers 裁贴纸、接入方的贴纸盘都从这里取，不用再翻每支模块的注释。
  // 得是 keyframes 里的一帧：keyframes/<id>/NN.png 和分层拆件里现成就有这张，取图不用另渲染
  if(stickerFrame!==undefined&&!(Number.isInteger(stickerFrame)&&kf.includes(stickerFrame)))fail(`stickerFrame 要是 keyframes 里的一帧（${JSON.stringify(kf)}），拿到 ${JSON.stringify(stickerFrame)}`);
+ // 第几批（第二批 11/02 加的）：只管 STATES 里的先后——图集一支一行、manifest 一支一条都按 STATES 的顺序排，
+ // 光按文件名排的话，第二批的 bass-playing、bow 会插到第一批的 confused 前面，第一批八支在图集里整行往下挪、manifest 里的图集坐标跟着变。
+ // 所以一批接一批：不写是第一批，往后每一批写自己的批号，新的一批永远接在老的后面，老的一行一条都不挪。不进 manifest
+ if(batch!==undefined&&!(Number.isInteger(batch)&&batch>=1))fail(`batch 要是从 1 起的整数（第几批；不写就是第一批），拿到 ${JSON.stringify(batch)}`);
+ // 节拍帧（第二批 11/02 乐器那一批加的）：接入方按 bpm 逐帧步进、不放 GIF 的时候，强拍要落在「爪子触键、弓换向、鼓棒落下」那一帧——
+ // 那几帧的帧号写在这里，原样进 manifest。可以是空表（伏案写谱不跟拍）；写了就得是 0–frames-1 里从小到大、不重复的整数，
+ // 写错在读文件这一刻就报错，不等接入方那边对不上拍。不写就没有这个键（老动作都没有，条目一字不变）。
+ // 按下标 0..length−1 一个一个查，不用 every：every 跳过稀疏数组的空位，new Array(3) 会原样通过、进 manifest 成 [null,null,null]
+ if(beatFrames!==undefined&&!(Array.isArray(beatFrames)&&[...beatFrames.keys()].every(n=>Object.hasOwn(beatFrames,n)&&Number.isInteger(beatFrames[n])&&beatFrames[n]>=0&&beatFrames[n]<frames&&(n===0||beatFrames[n]>beatFrames[n-1]))))fail(`beatFrames 要是 0–${frames-1} 里从小到大、不重复的整数帧号（可以是空表 []），拿到 ${JSON.stringify(beatFrames)}`);
  if(!check||typeof check!=='object')fail('check 要是对象');
  const unknown=Object.keys(check).filter(k=>!CHECK_KEYS.includes(k));
  if(unknown.length)fail(`check 不认识 ${unknown.join(' / ')}——认的是 ${CHECK_KEYS.join(' / ')}`);
  const allow=Object.fromEntries(FRAME_LIST_KEYS.map(k=>[k,check[k]===undefined?new Set():frameSet(check[k],frames,fail,k)]));
  if(check.firstFrameEyesClosed!==undefined&&typeof check.firstFrameEyesClosed!=='boolean')fail('check.firstFrameEyesClosed 要是 true / false');
  if(check.verify!==undefined&&typeof check.verify!=='function')fail('check.verify 要是函数 verify(i, info)');
- const entry={id,label,frames,keyframes:[...kf],...(segments?{segments:segments.map(seg=>({...seg}))}:{}),...(seamStep!==undefined?{seamStep}:{}),...(handoff?{handoff:{...handoff}}:{}),...(stickerFrame!==undefined?{stickerFrame}:{}),group};
+ const entry={id,label,frames,keyframes:[...kf],...(segments?{segments:segments.map(seg=>({...seg}))}:{}),...(seamStep!==undefined?{seamStep}:{}),...(handoff?{handoff:{...handoff}}:{}),...(stickerFrame!==undefined?{stickerFrame}:{}),...(beatFrames!==undefined?{beatFrames:[...beatFrames]}:{}),group};
  // plugin 不可枚举：谁把 STATES 整个序列化（JSON.stringify、structuredClone）都只看见老动作那种干干净净的一行
  Object.defineProperty(entry,'plugin',{value:Object.freeze({mod,file,draft,allow,firstFrameEyesClosed:!!check.firstFrameEyesClosed,verify:check.verify||null})});
  STATES.push(entry);
@@ -882,11 +891,17 @@ function pluginPose(s,F,p,closedAt,opts){
 function loadStates(){
  let names;
  try{names=fs.readdirSync(STATES_DIR);}catch(error){if(error.code==='ENOENT')return;throw error;}
+ const found=[];
  for(const name of names.sort()){
-  if(STATE_FILE.test(name)){registerState(require(path.join(STATES_DIR,name)),{file:`states/${name}`});continue;}
+  if(STATE_FILE.test(name)){found.push([name,require(path.join(STATES_DIR,name))]);continue;}
   // 名字不合规矩的脚本不悄悄跳过：Sign_Yes.cjs 这种画的人以为接上了、其实没进来，宁可在终端说一声（打在 stderr，不弄脏 check-art 的 JSON）
   if(/\.(c|m)?js$/.test(name)&&!name.startsWith('_'))console.warn(`states/${name} 没读进来：文件名要是 <id>.cjs（小写英文、用 - 连）；还不想进 STATES 的草稿用 _ 开头`);
  }
+ // 一批接一批：先按 batch（不写是第一批），同一批里还是文件名的顺序（sort 是稳定的，上面已经按文件名排好）。
+ // 只有第一批的时候这一步一个都不挪，读进来的顺序和原来逐个相同
+ const batchOf=mod=>mod&&Number.isInteger(mod.batch)?mod.batch:1;
+ found.sort((a,b)=>batchOf(a[1])-batchOf(b[1]));
+ for(const [name,mod] of found)registerState(mod,{file:`states/${name}`});
 }
 // 预览一支草稿（_ 开头的文件，比如 _template.cjs）或者正式的那支：按文件名找，找到就登记进这一个进程的 STATES，别的进程看不见它
 function loadStateFile(name){

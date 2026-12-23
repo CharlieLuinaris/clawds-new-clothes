@@ -60,7 +60,7 @@ function loadOutfit(o){
  if(!mod||typeof mod!=='object')throw Error(`Outfit is not a module object: ${o}`);
  const label=mod.name||(typeof o==='string'?o:'(module)');
  if(!outfitColors.has(mod)){
-  for(const k of ['hat','costume'])if(mod[k]!=null&&typeof mod[k]!=='function')throw Error(`outfit ${label}: ${k} must be a function`);
+  for(const k of ['hat','costume','bag'])if(mod[k]!=null&&typeof mod[k]!=='function')throw Error(`outfit ${label}: ${k} must be a function`);
   if(mod.propShift!=null){
    const plain=v=>v&&typeof v==='object'&&!Array.isArray(v);
    if(!plain(mod.propShift))throw Error(`outfit ${label}: propShift must look like { happy: { star: [20, 0] } }`);
@@ -178,7 +178,7 @@ function render(id,index,override={}){
  // 所以换了帽子照样落后一拍（hatLag）、沉一下（hatDrop）、跟着歪（hatTilt / lean）、被抱起来横挪（hatShift）、睡着时躺在 (216,253) 半大——
  // 这些都已经算进了 x、y、scale、angle，衣服的帽子只要在礼帽那个 140×40 的框里画就全继承下来。
  // ctx.rect / ctx.pattern 收的是框里的坐标（左上角 0,0，檐底那一行是 y 40，往上画 y 可以是负的），引擎替它乘 scale、套同一个 transform、画进 hat 层
- function putOnHat(x,y,scale=1,angle=0){
+ function putOnHat(x,y,scale=1,angle=0,wearer=body){
   if(!outfit?.mod.hat){hat(x,y,scale,angle);return;}
   const transform={cx:x+70*scale,cy:y+40*scale,a:angle};
   const box=(lx,ly,w,h,color,tag)=>r('hat',x+lx*scale,y+ly*scale,w*scale,h*scale,color,transform,tag?`outfit-${tag}`:null);
@@ -187,7 +187,10 @@ function render(id,index,override={}){
    pattern:(rows,lx,ly,color='ink',unit=5)=>rows.forEach((row,j)=>[...row].forEach((v,i)=>{if(v==='1')box(lx+i*unit,ly+j*unit,unit,unit,color);})),
    transform,x,y,scale,angle,
    aside:!!(p.sleep||p.tool.hatAside),sleep:!!p.sleep,side:!!p.side,onHead:{...onHead},
-   body:{...body},p:poseView
+   body:{...wearer},p:poseView,
+   // 第几支、第几帧（1223 圣诞那套加的）：绒球要晚帽子半拍晃，得拿 motion.cjs 的 pose(state, frame−1) 看上一帧帽子怎么动；
+   // 只是多递两个数，不读它的衣服什么都不变
+   state:id,frame:index
   },x,y,scale,angle);
  }
  // 待机的地面干干净净；侧身走跑才有地：窗口 x 70–230、y 274–277，paperEdge 虚线每帧向后滚 speed px，
@@ -245,8 +248,17 @@ function render(id,index,override={}){
  // hatTilt 转帽子时为了不压眼会连带把帽子抬起（|tilt|×1.3），檐下必然开缝；只想要「帽子歪了」用 hatShift 整顶横挪（被抱起来用 10），檐留在头上
  const hatTilt=p.tool.hatTilt||0,hatLift=Math.max(p.tool.hatLift||0,Math.abs(hatTilt)*1.3);
  const onHead={x:body.x-10+(p.tool.hatShift||0),y:body.y-40+p.hatLag+p.hatDrop-Math.round(hatLift),angle:p.lean*.7+hatTilt};
+ // 帽子交到别处（tool.hatAt = { x, y, scale, angle }：框的左上角、大小、转角，scale 不写是 1、angle 不写是 0）：
+ // 堆雪人（states/snowman.cjs）把他头上那顶摘下来、戴到雪人头上、滑下来再落回他头上。和躺在地上那次走同一个 putOnHat，
+ // 所以穿着衣服时挪过去的就是那件衣服的帽子；它不算躺在地上（ctx.aside 照旧只认睡着和 tool.hatAside）。
+ // 老动作一帧都没写过 hatAt，下面那一行对它们不进，画出来逐字节不变
+ const hatAt=p.tool.hatAt;
+ if(hatAt&&!(Number.isFinite(hatAt.x)&&Number.isFinite(hatAt.y)&&(hatAt.scale===undefined||(Number.isFinite(hatAt.scale)&&hatAt.scale>0))&&(hatAt.angle===undefined||Number.isFinite(hatAt.angle))))throw Error(`${id} 第 ${index} 帧：tool.hatAt 要写成 { x, y, scale?, angle? }，拿到 ${JSON.stringify(hatAt)}`);
  // 帽子躺在地上：睡着时、以及刚坐起来还没扣回去的那一帧（tool.hatAside，伸懒腰第 6 帧）都在 (216,253) 半大
  if(p.sleep||p.tool.hatAside){putOnHat(216,253,0.5,0);}
+ // 交到别处时递给衣服的 body 是框底下一个站直的他（框里的单位：框左上角往右 10、往下 40，120×55）——
+ // 风雪帽的护耳按 body 量该垂多长，不换的话会一路垂到他自己的领口，帽子举得越高护耳拖得越长；换成这个，护耳和他站着戴时一样长，再跟着 scale 缩
+ else if(hatAt)putOnHat(hatAt.x,hatAt.y,hatAt.scale??1,hatAt.angle??0,{x:hatAt.x+10,y:hatAt.y+40,w:120,h:55});
  else putOnHat(onHead.x,onHead.y,1,onHead.angle);
  // The complete leather strap belongs inside the waistcoat silhouette.
  // It has its own layer, clipped to the transformed clothing in every frame.
@@ -277,6 +289,17 @@ function render(id,index,override={}){
  if(showBag){
   r('bag',bagx,bagy,bagWidth,bagHeight,'leatherDark',bagtr,'bag');r('bag',bagx+4,bagy+4,bagWidth-8,bagHeight-5,'leather',bagtr);
   r('bag',bagx,bagy,bagWidth,9,'paperEdge',bagtr);r('bag',bagx+13,bagy+12,10,10,'gold',bagtr);r('bag',bagx+16,bagy+15,4,4,'leatherDark',bagtr);
+  // 衣服往包上别一点东西（1223 圣诞那套：包盖上一小枝冬青）：坐标是包这一块的局部坐标——左上角 (0,0)、宽 35、高 30（睡着抱在胸前是 26），
+  // 包盖是最上面 9 行；套包同一个 transform（跟着甩、跟着颠、侧身绕到背后、睡着抱在胸前），画进 bag 层，手和脚照旧压在它上面。
+  // 只有写了 bag() 的衣服才跑这一段，没写的（老四套）和不穿衣服一行都不进
+  if(outfit?.mod.bag){
+   const box=(lx,ly,w,h,color,tag)=>r('bag',bagx+lx,bagy+ly,w,h,color,bagtr,tag?`outfit-${tag}`:null);
+   outfit.mod.bag({
+    rect:(lx,ly,w,h,color='ink',tag=null)=>box(lx,ly,w,h,color,tag),
+    pattern:(rows,lx,ly,color='ink',unit=5)=>rows.forEach((row,j)=>[...row].forEach((v,i)=>{if(v==='1')box(lx+i*unit,ly+j*unit,unit,unit,color);})),
+    x:bagx,y:bagy,w:bagWidth,h:bagHeight,a:p.bag.a,side:!!p.side,sleep:!!p.sleep,p:poseView,state:id,frame:index
+   });
+  }
  }
  // 红脸（害羞脸红）：两块 red 15×10 贴在两眼外侧，画在 eyes 层——被手或包盖住 coveredEyePixels 会报出来；
  // 身子压 10 时红脸会掉进包里，所以顶多压到包顶上 10
@@ -582,7 +605,7 @@ function render(id,index,override={}){
    eyes:eyeAnchors.map((ax,n)=>{const kind=eyeKind(p,n),d=paint.primitives.find(q=>q.tag===`eye-${n+1}`);return {x:Math.round(ax+p.gazeX),y:Math.round(body.y+(p.sleep?11:5)+p.gazeY),w:10,h:20,kind,drawn:d?{x:d.x,y:d.y,w:d.w,h:d.h}:null};}),
    hands:p.hands.map(h=>({x:h.x,y:h.y,w:20,h:20,a:h.a||0,cx:h.x+10,cy:h.y+10,color:h.color||'skin'})),
    feet:footXs.map((fx,n)=>({x:fx+(p.footOffsets?.[n]||0),y:263+p.jump-p.feet[n],w:10,h:10})),
-   hat:hatAside?{x:216,y:253,w:70,h:20,scale:.5,angle:0,aside:true}:{x:onHead.x,y:onHead.y,w:140,h:40,scale:1,angle:onHead.angle,aside:false},
+   hat:hatAside?{x:216,y:253,w:70,h:20,scale:.5,angle:0,aside:true}:hatAt?{x:hatAt.x,y:hatAt.y,w:140*(hatAt.scale??1),h:40*(hatAt.scale??1),scale:hatAt.scale??1,angle:hatAt.angle??0,aside:false}:{x:onHead.x,y:onHead.y,w:140,h:40,scale:1,angle:onHead.angle,aside:false},
    bag:showBag?{x:bagx,y:bagy,w:bagWidth,h:bagHeight,a:p.bag.a}:null
   };
   try{state.plugin.mod.paint(ctx,pv,index);}
@@ -595,6 +618,39 @@ function render(id,index,override={}){
  const eyes=paint.primitives.filter(q=>q.tag.startsWith('eye-'));
  if(eyes.some(e=>{const k=eyeKind(p,+e.tag.slice(4)-1);return e.w!==EYE_W[k]||e.h!==EYE_H[k];}))throw Error(`${id}: eye size drift`);
  const drawnKinds=eyes.map(e=>eyeKind(p,+e.tag.slice(4)-1));
+ // 整只按 90° 的整数倍转（tool.spin，度数，正是顺时针——和 lean、手的 a 同一个方向）：第三批（1223）滑雪板空翻开的口子，只认写了 tool.spin 的帧，
+ // 老动作和前两批一帧都没写过，这一段一行都不进，产物逐字节不变。转的是人和他身上的东西：除 paper（最底：地、背后的光）和 effects（最上：雪沫、星）
+ // 以外的每一层，绕身子中心整格转；paper、effects 留在世界里不跟着转——地不会翻到天上去，飞在半空的雪沫也不会跟着人打滚。
+ // 轴心 (body.x + 60, body.y + 5·⌊body.h/10⌋)：x 落在 5 的倍数上、y 落在 …3 / …8 的行上，正好是 5px 格的一个格点，转完 5px 的块还在 5 格上，一个像素不糊、不丢；
+ // 有像素转出画布就直接报错（人不许被裁掉一截）。部件框、身子框跟着转（90°、270° 宽高对调），meta 记 spin: { angle, pivot }。
+ // 眼睛尺寸那一条在转之前查（查的是画法），脚露没露那一条在转之后查（查的是这一帧真画出来的样子）。
+ // 有两样不跟着转：meta.paintRects（画的人自己那几笔的原始坐标，state-check 拿它量 5px 格——量的是画法，转之前在格上、轴心又在格点上，转完照样在格上），
+ // 和 meta.lettering（只有打字、写信那几支老动作按 id 写，states/ 里的新动作写不出来，不会和 spin 同帧）。以后谁要按画面坐标读这两样，先在这里把它们也转了。
+ // 「不许镜像」查的是 p.mirror：renderVariant / render 带进来的 override.mirror 在函数开头就 Object.assign 进了 p，同一条拦得住（转着的帧带 mirror 直接报错）
+ if(p.tool.spin!==undefined&&!Number.isFinite(p.tool.spin))throw Error(`${id} 第 ${index} 帧：tool.spin 要是数（度数），拿到 ${p.tool.spin}`);
+ const spinDeg=((Math.round(p.tool.spin||0)%360)+360)%360;let spun=null;
+ if(spinDeg){
+  if(spinDeg%90)throw Error(`${id} 第 ${index} 帧：tool.spin 只能是 90 的倍数，拿到 ${p.tool.spin}`);
+  if(p.sleep||p.side||p.lean||p.mirror)throw Error(`${id} 第 ${index} 帧：tool.spin 只给正面、不睡、不 lean、不镜像的帧用`);
+  const turns=spinDeg/90,cx=body.x+60,cy=body.y+5*Math.floor(body.h/10);
+  const turnPx=turns===1?(x,y)=>[cx+cy-1-y,cy-cx+x]:turns===2?(x,y)=>[2*cx-1-x,2*cy-1-y]:(x,y)=>[cx-cy+y,cx+cy-1-x];
+  const turnPt=turns===1?(x,y)=>[cx+cy-y,cy-cx+x]:turns===2?(x,y)=>[2*cx-x,2*cy-y]:(x,y)=>[cx-cy+y,cx+cy-x];
+  const spinBox=(x,y,w,h)=>{const [a,b]=turnPt(x,y),[c,d]=turnPt(x+w,y+h);return {x:Math.min(a,c),y:Math.min(b,d),w:Math.abs(c-a),h:Math.abs(d-b)};};
+  for(const name of ORDER){
+   if(name==='paper'||name==='effects')continue;
+   const src=paint.layers[name],out=Buffer.alloc(W*H*4);
+   for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+    const a=(y*W+x)*4;if(!src[a+3])continue;
+    const [X,Y]=turnPx(x,y);
+    if(X<0||Y<0||X>=W||Y>=H)throw Error(`${id} 第 ${index} 帧：tool.spin ${spinDeg}° 转完 ${name} 层有像素出了画布（${X}, ${Y}）`);
+    src.copy(out,(Y*W+X)*4,a,a+4);
+   }
+   out.copy(src);
+  }
+  for(const part of paint.primitives){if(part.layer==='paper'||part.layer==='effects')continue;Object.assign(part,spinBox(part.x,part.y,part.w,part.h));part.polygon=part.polygon.map(([a,b])=>turnPt(a,b));}
+  Object.assign(body,spinBox(body.x,body.y,body.w,body.h));
+  pixels=paint.merge();spun={angle:spinDeg,pivot:[cx,cy]};
+ }
  for(const f of feet){let seen=0;for(let y=Math.ceil(f.y);y<Math.floor(f.y+f.h);y++)for(let x=Math.ceil(f.x);x<Math.floor(f.x+f.w);x++){const i=(y*W+x)*4;if(pixels[i]===rgba.skin[0]&&pixels[i+1]===rgba.skin[1]&&pixels[i+2]===rgba.skin[2]&&pixels[i+3]===255)seen++;}if(seen<70)throw Error(`${id} frame ${index}: foot hidden (${seen})`);}
  // 镜像（只给 renderVariant 手工导出用，比如指路要一张不换边的左手版）：override 带 mirror:true 时，合成图和每一层都按行左右翻，
  // 部件坐标、身体框、字的位置跟着翻，meta 记 mirrored。上面的检查（脚露没露、眼睛尺寸）在翻之前做，翻不改像素数；正式导出的包里不出镜像帧
@@ -607,6 +663,6 @@ function render(id,index,override={}){
   if(lettering)lettering.letters=lettering.letters.map(l=>({...l,x:W-l.x-l.width}));
   mirrored=true;
  }
- return {pixels,layers,meta:{state:id,frame:index,t:p.t,body,pose:p,parts:paint.primitives,lettering,...(mirrored?{mirrored}:{}),...(outfit?{outfit:outfit.name}:{}),eyeSprite:{open:[10,20],closed:[10,5],...(drawnKinds.includes('half')?{half:[10,10]}:{}),...(drawnKinds.includes('dot')?{dot:[10,10]}:{}),...(drawnKinds.includes('star')?{star:[15,15]}:{}),visible:eyes.length},baseline:273,canvas:[300,300],alpha:'binary',strapClippedToCostume:true,anatomy:{hands:2,feet:4,mouth:0}},...(pluginRects?{paintRects:pluginRects}:{})};
+ return {pixels,layers,meta:{state:id,frame:index,t:p.t,body,pose:p,parts:paint.primitives,lettering,...(mirrored?{mirrored}:{}),...(spun?{spin:spun}:{}),...(outfit?{outfit:outfit.name}:{}),eyeSprite:{open:[10,20],closed:[10,5],...(drawnKinds.includes('half')?{half:[10,10]}:{}),...(drawnKinds.includes('dot')?{dot:[10,10]}:{}),...(drawnKinds.includes('star')?{star:[15,15]}:{}),visible:eyes.length},baseline:273,canvas:[300,300],alpha:'binary',strapClippedToCostume:true,anatomy:{hands:2,feet:4,mouth:0}},...(pluginRects?{paintRects:pluginRects}:{})};
 }
 module.exports={STATES,palette,render,renderVariant:(id,index,options)=>render(id,index,options),ORDER,PLUGIN_LAYERS,SHAPES,EYE_W,EYE_H,EYE_TOP};

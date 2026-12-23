@@ -7,7 +7,7 @@
 // Export the immutable component renderer without changing any source assets.
 // Usage: node export.cjs | node export.cjs --package-only | node export.cjs --outfit beret --preview | node export.cjs --state <id> --preview [--outfit beret]
 //        node export.cjs --stickers [--outfit beret] [--state <id>]
-//        node export.cjs --outfit <name>（这一套衣服的整包）| node export.cjs --package-outfits（四套打成换装 zip）
+//        node export.cjs --outfit <name>（这一套衣服的整包）| node export.cjs --package-outfits（outfits/ 里的每一套打成换装 zip）
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const crypto = require('node:crypto');
@@ -19,7 +19,7 @@ const OUT = __dirname;
 const W = 300, H = 300, BYTES = W * H * 4;
 // 全量导出的包名跟着 package.json 走：仓库改名、升版本只改那一处
 const ARCHIVE = `${PKG.name}-v${PKG.version}.zip`;
-// 换装 zip 另起一个名字（--package-outfits 打，给 Release 附的那一份）；四套衣服的整包不进上面那个全量 zip
+// 换装 zip 另起一个名字（--package-outfits 打，给 Release 附的那一份）；衣服的整包不进上面那个全量 zip
 const OUTFIT_ARCHIVE = `${PKG.name}-outfits-v${PKG.version}.zip`;
 const LOCOMOTION_IDS = new Set(['strolling', 'running', 'sprinting', 'hopping', 'jumping', 'leaping', 'front-running']);
 // v8 起分三组：情绪这 4 个单独一组，其余照旧——老动作一个都不挪组，v8 的四个道具动作、v9 的五个新动作都落在 core
@@ -213,6 +213,8 @@ async function exportAll() {
       // 表情包定帧（第一批起，states/ 的模块写 stickerFrame；1015 老动作里伸懒腰、扶帽致意、蓄力高跳、轻轻蹦也补了）：当静图表情包、推送配图取这一帧；
       // 没写的动作不出这个键，条目一字不变
       ...(state.stickerFrame !== undefined ? { stickerFrame: state.stickerFrame } : {}),
+      // 节拍帧（第二批 11/02 起，states/ 的模块写 beatFrames）：接入方按 bpm 逐帧步进时，强拍落在这几帧上；没写的动作不出这个键，条目一字不变
+      ...(state.beatFrames !== undefined ? { beatFrames: state.beatFrames } : {}),
       gif: gifPath, static: `static/clawd-${id}.png`, png: `static/clawd-${id}.png`,
       sheet: { path: playbackSheetPath, columns: 10, rows: Math.ceil(state.frames / 10), width: playbackSheet.width, height: playbackSheet.height, cellWidth: W, cellHeight: H },
       keyframeSheet: { path: keySheetPath, columns: selected.length, rows: 1, width: keySheet.width, height: keySheet.height },
@@ -369,7 +371,7 @@ async function previewOutfit(name) {
   if (report.problems.length) process.exitCode = 1;
 }
 
-// 换装整包（--outfit <name>，不带 --preview）：这一套衣服穿在 48 支动作和朝西的指路上，接入方拿去就能换衣服用。
+// 换装整包（--outfit <name>，不带 --preview）：这一套衣服穿在全部动作和朝西的指路上，接入方拿去就能换衣服用。
 // 目录、文件名全照基础那套，只往下多一层衣服名：gif/<o>/clawd-<id>.gif、static/<o>/clawd-<id>.png（第 0 帧，不取 stickerFrame）、
 // sheets/<o>/<id>-keyframes.png（关键帧表）、variants/<o>/clawd-pointing-west.gif|png，根上再放一份 manifest-<o>.json。
 // 规格和基础那套是同一份：300×300、1 位透明、70/60/70、无限循环；GIF 和 exportAll 一字不差的一组参数、同一套核对，
@@ -412,7 +414,7 @@ async function exportOutfit(name) {
   render('idle', 0, { outfit: name });
   // 和引擎 require 的是同一个文件、同一份缓存（engine.cjs 也住在 OUT）
   const mod = require(path.join(OUT, 'outfits', `${name}.cjs`)), label = mod.label || name;
-  // 整套重出：先把这一套的四个旧目录和旧索引清掉，删掉的动作不留旧图。只清 <目录>/<衣服名> 这一层，基础那 48 支和别的衣服碰不到
+  // 整套重出：先把这一套的四个旧目录和旧索引清掉，删掉的动作不留旧图。只清 <目录>/<衣服名> 这一层，基础那一套和别的衣服碰不到
   for (const dir of OUTFIT_DIRS) {
     const target = path.join(OUT, dir, name);
     if (path.dirname(target) !== path.join(OUT, dir)) throw new Error(`${target} 不在 ${dir}/ 下面一层，不清`);
@@ -466,6 +468,8 @@ async function exportOutfit(name) {
       ...(state.segments ? { segments: state.segments.map(seg => ({ ...seg, frameCount: seg.to - seg.from + 1, durationMs: delays.slice(seg.from, seg.to + 1).reduce((a, b) => a + b, 0) })) } : {}),
       ...(state.handoff ? { handoff: state.handoff } : {}),
       ...(state.stickerFrame !== undefined ? { stickerFrame: state.stickerFrame } : {}),
+      // 节拍帧和基础 manifest 一个口径：模块写了就原样带上，没写的动作不出这个键
+      ...(state.beatFrames !== undefined ? { beatFrames: state.beatFrames } : {}),
       gif: gifPath, static: staticPath, png: staticPath,
       keyframeSheet: { path: keySheetPath, columns: selected.length, rows: 1, width: keySheet.width, height: keySheet.height }
     });
@@ -499,7 +503,7 @@ async function exportOutfit(name) {
   return manifest;
 }
 
-// 换装 zip（--package-outfits）：四套整包打成一个 clawds-new-clothes-outfits-v<版本>.zip，给 Release 附的那一份。
+// 换装 zip（--package-outfits）：每一套的整包打成一个 clawds-new-clothes-outfits-v<版本>.zip，给 Release 附的那一份。
 // 衣服名单从 outfits/*.cjs 读（_ 开头的草稿不算）：包里有什么由仓库决定，不由这台电脑上跑过哪几套决定，哪套缺 manifest-<o>.json 就停下。
 // 基础那个全量 zip 是先打包、后盖章（包里的图没有署名，老问题，另开一单）；这里反过来，先 stampTree 这几个目录（盖过的跳过）再打包。
 // 不带 stickers/：和全量 zip 不带它是同一个理由——618 那档在不在，全看这台电脑跑没跑过 --stickers；manifest-<o>.json 的 stickers 那一节写着 inArchive: false。
@@ -724,7 +728,23 @@ const STICKER_NOTES = {
   'sign-no': '死鱼眼撇开、举着红叉牌左右摇——「不行」「才不要」',
   'sign-yes': '举着绿勾牌、眨一只眼冒颗星——「好」「收到」「可以」',
   surprised: '脚钉在地上、帽子自己弹起来、金线迸开——「啊？！」「真的假的」「吓我一跳」',
-  sweating: '帽檐挂着大汗珠、扭开脸挠腮干笑——「^^;」「被抓到了」「对不起嘛」'
+  sweating: '帽檐挂着大汗珠、扭开脸挠腮干笑——「^^;」「被抓到了」「对不起嘛」',
+  // 第二批（11/02 乐器那一批）：八支都整圈放（没有叫 sticker 的段），GIF 从表情包定帧起头
+  'piano-playing': '坐在小琴凳上弹一排小琴键，帽子跟着拍子点，使劲的时候两只手举高砸下去——「在弹琴」「这首给你」',
+  'listening-sway': '坐在小琴凳上半眯着眼左右慢慢摇，身边飘音符——「在听」「好听」「陪你听歌」',
+  'strings-playing': '抵着一把小提琴、右手拉着长弓，半眯着眼拉得入神——「在拉琴」「给你拉一首」',
+  'bass-playing': '抱着一把比他还高的低音提琴拨弦，拨一下身子一沉——「咚」「来点低音」',
+  'drums-playing': '左边小鼓右边小镲，两根鼓棒举高砸下去、镲一闪——「咚咚锵」「燃起来了」',
+  conducting: '站在小指挥台上举着指挥棒打拍子，棒尖拖一串金点——「预备——起」「听我的」',
+  composing: '伏在书桌前拿羽毛笔往五线谱上写音，抬头想一下冒出一颗音符——「在写曲子」「想到了」',
+  bow: '两只手一张「当当」，然后右手按着胸口深深鞠一躬——「谢谢」「谢幕」「献丑了」',
+  // 第三批（12/23 圣诞那一批）：堆雪人只放 sticker 62–66 那一下拍手，这句就只写那一下；别的五支整圈放，GIF 从表情包定帧起头
+  bell: '右手提着小金铃一抖一收地摇，铃舌甩到哪边哪边冒音符，最后高高举起叮一下——「叮叮当」「圣诞快乐」',
+  mail: '掀开包盖抽出一封火漆信，举过头顶亮一颗星，再捧到身前往前一递——「有你的信」「给你」',
+  present: '把系着金蝴蝶结的红礼物盒托过头顶晃两下，转个身捧过去、眯着眼笑——「送你」「圣诞礼物」「节日快乐」',
+  skating: '穿着冰刀一左一右地蹬，转两圈差点摔、一扑稳住——「去溜冰啦」「滑起来」「差点摔了」',
+  snowboard: '踩着滑雪板蹬起来、板底炸开两团雪，半空往后翻一整圈——「冲呀」「下雪啦」「玩疯了」',
+  snowman: '光着脑袋眯眼笑，两只手在他和雪人中间「啪、啪」地拍，雪人戴着他的帽子——「堆好啦」「下雪啦」「圣诞快乐」'
 };
 // 量外框：这几帧里所有不透明像素的 [x0, y0, x1, y1)（画布坐标，右下不含），一个像素都没画就是 null
 function opaqueBounds(buffers) {
@@ -898,9 +918,9 @@ if (require.main === module) {
   const named = v => v && !v.startsWith('--');
   // 新动作只出预览：--state 不带 --preview 的话没有别的事可做（正式导出就是 node export.cjs，states/ 里的正式文件自己会进来）
   // 换装：--outfit <name> --preview 只出十帧预览；不带 --preview 就是这一套的整包，写进 gif/<o>/、static/<o>/、sheets/<o>/、variants/<o>/ 和 manifest-<o>.json，
-  //   不碰基础那 48 支，不打全量 zip。--outfit 后面忘了带名字（npm run export:outfit 少了 -- <名字>）直接报错，不再掉进 exportAll 悄悄重出基础包
+  //   不碰基础那一套，不打全量 zip。--outfit 后面忘了带名字（npm run export:outfit 少了 -- <名字>）直接报错，不再掉进 exportAll 悄悄重出基础包
   // 贴纸：--stickers 自己一路，可配 --outfit（穿上那件再裁）和 --state（只裁一支）；不碰 gif/static/manifest，不打包
-  // 换装 zip：--package-outfits 自己一路，不配别的；四套的 manifest-<o>.json 都在才打
+  // 换装 zip：--package-outfits 自己一路，不配别的；每一套的 manifest-<o>.json 都在才打
   const job = argv.includes('--stickers') && !argv.includes('--package-outfits')
     ? (((at < 0 && outfit === undefined) || named(outfit)) && ((stateAt < 0 && stateName === undefined) || named(stateName)) && !argv.includes('--preview') && !argv.includes('--package-only')
       ? exportStickers({ outfit: outfit || null, only: stateName || null }) : Promise.reject(new Error('贴纸：node export.cjs --stickers [--outfit <name>] [--state <id>]')))
