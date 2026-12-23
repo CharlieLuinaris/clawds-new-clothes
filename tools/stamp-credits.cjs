@@ -16,6 +16,9 @@
 // 换成下面这一句——那套衣服是我给 Charlie 画的，不是她的设计，跟着图走的名字得写对：
 //   Clawd animations & engine by Luin Luinaris (https://github.com/luinluinaris); Christmas outfit by Luin Luinaris for Charlie.
 //   Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.
+// 衣柜那一张总表（docs/img/outfits.png）五身都在：前四身是 Charlie 设计的，第五身是我画的，单拿哪一句都不全，给它合起来的一句：
+//   Clawd animations & engine by Luin Luinaris (https://github.com/luinluinaris); outfits by Charlie Luinaris, Christmas outfit by Luin Luinaris for Charlie.
+//   Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.
 // 不写 --credit 就一张一张挑（creditFor）；写了 --credit，这一趟每张都盖那一句。
 // 「盖过了没有」认得这几句里的任何一句：一张图只带一条署名，换个目录、换个命令再跑一遍也不会叠出第二条。
 
@@ -30,7 +33,12 @@ const CHRISTMAS_CREDIT =
   'Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.';
 // 哪一身换哪一句：键是衣服名，也就是整包和贴纸底下多出来的那一层目录。往后哪一套不是 Charlie 设计的，在这里添一行
 const OUTFIT_CREDITS = { christmas: CHRISTMAS_CREDIT };
-const KNOWN_CREDITS = [DEFAULT_CREDIT, ...Object.values(OUTFIT_CREDITS)];
+// 五身同框的总表：仓库里面那一截路径（照 / 分隔）在这张单子上的，盖合起来的那一句
+const WARDROBE_CREDIT =
+  'Clawd animations & engine by Luin Luinaris (https://github.com/luinluinaris); outfits by Charlie Luinaris, Christmas outfit by Luin Luinaris for Charlie. ' +
+  'Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.';
+const WARDROBE_SHEETS = ['docs/img/outfits.png'];
+const KNOWN_CREDITS = [DEFAULT_CREDIT, ...Object.values(OUTFIT_CREDITS), WARDROBE_CREDIT];
 const AUTHOR = 'Luin Luinaris';
 const ROOT = path.resolve(__dirname, '..');
 
@@ -38,6 +46,7 @@ const ROOT = path.resolve(__dirname, '..');
 function creditFor(file) {
   const rel = path.relative(ROOT, path.resolve(file));
   const inside = rel !== '' && !rel.startsWith('..') && !path.isAbsolute(rel);
+  if (inside && WARDROBE_SHEETS.includes(rel.split(path.sep).join('/'))) return WARDROBE_CREDIT;
   const dirs = path.dirname(inside ? rel : path.normalize(file)).split(path.sep);
   for (const [outfit, credit] of Object.entries(OUTFIT_CREDITS)) if (dirs.includes(outfit)) return credit;
   return DEFAULT_CREDIT;
@@ -166,4 +175,4 @@ function main(argv) {
 }
 
 if (require.main === module) main(process.argv);
-module.exports = { stampPng, stampGif, stampTree, creditFor, DEFAULT_CREDIT, CHRISTMAS_CREDIT, OUTFIT_CREDITS, crc32 };
+module.exports = { stampPng, stampGif, stampTree, creditFor, DEFAULT_CREDIT, CHRISTMAS_CREDIT, WARDROBE_CREDIT, OUTFIT_CREDITS, crc32 };

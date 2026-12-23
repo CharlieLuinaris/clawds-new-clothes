@@ -9,6 +9,7 @@
 //        node export.cjs --state _template --preview
 // 规矩、每个字段的取值范围、锚点数字、常见穿帮，都在同目录的 README.md。
 module.exports = {
+  // batch: 4,             // 第几批：新画的动作写下一批的号（这一版到 3）；不写就算第一批，排在后面那几批的图集与 manifest 都会往后挪一行
   id: 'hop-twice',          // 草稿（_ 开头的文件）的 id 可以和文件名不一样；正式文件 states/hop-twice.cjs 里必须就叫 hop-twice
   label: '蹦两下',           // 中文名：预览页的卡片、manifest 的 label 都用它
   frames: 45,               // 只能是 45 / 48 / 90
