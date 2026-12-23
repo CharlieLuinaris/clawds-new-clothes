@@ -1,10 +1,10 @@
 <!-- tools/states-table.cjs 从 manifest.json 生成，别手改：改了动作就 npm run export，再 node tools/states-table.cjs -->
-# 48 个动作 · All moves
+# 62 个动作 · All moves
 
-48 moves, 2211 frames, 340 keyframes. Every GIF is 300 × 300, loops forever, and plays at 70 / 60 / 70 ms per frame.
+62 moves, 2988 frames, 452 keyframes. Every GIF is 300 × 300, loops forever, and plays at 70 / 60 / 70 ms per frame.
 The PNG in `static/` is always frame 0, for paused, low-power and reduced-motion views. The sticker still uses `stickerFrame` instead.
 
-一共 48 支、2211 帧、340 个关键帧。每支 GIF 都是 300 × 300、无限循环、每帧 70 / 60 / 70 毫秒轮着来；
+一共 62 支、2988 帧、452 个关键帧。每支 GIF 都是 300 × 300、无限循环、每帧 70 / 60 / 70 毫秒轮着来；
 `static/` 里的 PNG 一律是第 0 帧（暂停、省电、减少动态效果用它），贴纸的静图取「表情包定帧」那一帧。
 
 | id | 中文 | English | 组 · group | 帧 | 一圈 | 关键帧 | 表情包定帧 | 段 · segments | 来路 · origin |
@@ -57,7 +57,23 @@ The PNG in `static/` is always frame 0, for paused, low-power and reduced-motion
 | `sign-yes` | 举✅牌 | "Yes" sign | sticker · 表情包 | 45 | 3 s | 8 | 0 |  | batch 1 · 第一批 |
 | `surprised` | 震惊愣住 | Surprised | emotion · 情绪 | 45 | 3 s | 8 | 0 | once 0–40 → idle<br>sticker 0–14 | batch 1 · 第一批 |
 | `sweating` | 尴尬流汗 | Sweating | emotion · 情绪 | 45 | 3 s | 8 | 27 |  | batch 1 · 第一批 |
+| `bass-playing` | 拨低音提琴 | Plucking the double bass | prop · 道具 | 45 | 3 s | 8 | 4 | beats 4 13 22 31 40 | batch 2 · 第二批 |
+| `bow` | 谢幕鞠躬 | Taking a bow | core · 日常动作 | 45 | 3 s | 8 | 9 | once 0–30 → idle | batch 2 · 第二批 |
+| `composing` | 伏案写谱 | Composing at the desk | core · 日常动作 | 45 | 3 s | 8 | 15 | beats [] | batch 2 · 第二批 |
+| `conducting` | 指挥 | Conducting | core · 日常动作 | 45 | 3 s | 8 | 0 | four 0–20<br>three 20–35<br>two 35–43<br>beats 3 8 13 18 23 28 33 37 41 | batch 2 · 第二批 |
+| `drums-playing` | 打鼓 | Playing the drums | prop · 道具 | 45 | 3 s | 8 | 22 | brush 0–20<br>heavy 20–40<br>beats 2 7 12 17 22 27 32 37 | batch 2 · 第二批 |
+| `listening-sway` | 坐着听 | Listening, swaying | core · 日常动作 | 48 | 3.2 s | 8 | 12 | beats 12 36 | batch 2 · 第二批 |
+| `piano-playing` | 弹琴 | Playing the piano | prop · 道具 | 45 | 3 s | 8 | 21 | soft 0–20<br>loud 20–40<br>beats 2 7 12 17 22 27 32 37 | batch 2 · 第二批 |
+| `strings-playing` | 拉小提琴 | Playing the violin | prop · 道具 | 45 | 3 s | 8 | 6 | long 0–24<br>staccato 24–44<br>beats 1 13 25 27 29 31 33 35 37 39 41 43 | batch 2 · 第二批 |
+| `bell` | 摇铃铛 | Ringing a hand bell | prop · 道具 | 48 | 3.2 s | 8 | 28 |  | Christmas · 圣诞这一批 |
+| `mail` | 送信 | Delivering a letter | core · 日常动作 | 90 | 6 s | 8 | 18 | once 0–80 → idle | Christmas · 圣诞这一批 |
+| `present` | 送礼物 | Giving a present | core · 日常动作 | 48 | 3.2 s | 8 | 28 |  | Christmas · 圣诞这一批 |
+| `skating` | 溜冰 | Ice skating | locomotion · 走跑跳 | 90 | 6 s | 8 | 0 | glide 8–28 | Christmas · 圣诞这一批 |
+| `snowboard` | 滑雪板 | Snowboarding | locomotion · 走跑跳 | 48 | 3.2 s | 8 | 11 |  | Christmas · 圣诞这一批 |
+| `snowman` | 堆雪人 | Building a snowman | core · 日常动作 | 90 | 6 s | 8 | 63 | sticker 62–66 | Christmas · 圣诞这一批 |
 
 - **段**：能单独拿出来放的一段，帧号含两头。`once` 放一遍就接 `→` 后面那个动作的第 0 帧；`sticker` 是贴纸只放的那一小圈；`handoff` 是两个动作之间的过渡（伸懒腰：睡着 → 待机）。
 - **Segments**: frame ranges (inclusive) that can be played on their own. `once` plays one time and hands over to the move after `→`; `sticker` is the short loop used for stickers; `handoff` marks a transition between two moves.
-- 朝西的指路（`variants/clawd-pointing-west.*`）不算进 48 支：左手指、包还在右腰。
+- **beats**：节拍帧。按 bpm 一帧一帧往前走（不放 GIF）的时候，强拍落在这几帧上；`beats []` 是不跟拍、原样循环。怎么放写在 `states/README.md` 的 `beatFrames` 那一行。
+- **Beats**: beat frames. When a player steps frame by frame to a bpm instead of playing the GIF, the strong beats land on these frames; `beats []` means the move ignores the beat and just loops. The stepping rules are in the `beatFrames` row of `states/README.md`.
+- 朝西的指路（`variants/clawd-pointing-west.*`）不算进 62 支：左手指、包还在右腰。

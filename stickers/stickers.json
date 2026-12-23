@@ -2279,6 +2279,664 @@
       }
     },
     {
+      "id": "bass-playing",
+      "label": "拨低音提琴",
+      "description": "抱着一把比他还高的低音提琴拨弦，拨一下身子一沉——「咚」「来点低音」",
+      "outfit": null,
+      "stickerFrame": 4,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 4,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": -1,
+        "top": 75,
+        "side": 226
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-bass-playing.gif",
+          "png": "300/clawd-bass-playing.png",
+          "gifBytes": 71570,
+          "pngBytes": 1318,
+          "fill": 0.71
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-bass-playing.gif",
+          "png": "408/clawd-bass-playing.png",
+          "gifBytes": 80784,
+          "pngBytes": 1620,
+          "fill": 0.52
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-bass-playing.gif",
+          "png": "618/clawd-bass-playing.png",
+          "gifBytes": 156848,
+          "pngBytes": 3490,
+          "fill": 0.69
+        }
+      }
+    },
+    {
+      "id": "bow",
+      "label": "谢幕鞠躬",
+      "description": "两只手一张「当当」，然后右手按着胸口深深鞠一躬——「谢谢」「谢幕」「献丑了」",
+      "outfit": null,
+      "stickerFrame": 9,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 9,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 34,
+        "top": 100,
+        "side": 237
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-bow.gif",
+          "png": "300/clawd-bow.png",
+          "gifBytes": 32619,
+          "pngBytes": 1031,
+          "fill": 0.75
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-bow.gif",
+          "png": "408/clawd-bow.png",
+          "gifBytes": 37785,
+          "pngBytes": 1333,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-bow.gif",
+          "png": "618/clawd-bow.png",
+          "gifBytes": 69371,
+          "pngBytes": 2799,
+          "fill": 0.73
+        }
+      }
+    },
+    {
+      "id": "composing",
+      "label": "伏案写谱",
+      "description": "伏在书桌前拿羽毛笔往五线谱上写音，抬头想一下冒出一颗音符——「在写曲子」「想到了」",
+      "outfit": null,
+      "stickerFrame": 15,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 15,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 74,
+        "top": 103,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-composing.gif",
+          "png": "300/clawd-composing.png",
+          "gifBytes": 23974,
+          "pngBytes": 1235,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-composing.gif",
+          "png": "408/clawd-composing.png",
+          "gifBytes": 27029,
+          "pngBytes": 1546,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-composing.gif",
+          "png": "618/clawd-composing.png",
+          "gifBytes": 49885,
+          "pngBytes": 3377,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "conducting",
+      "label": "指挥",
+      "description": "站在小指挥台上举着指挥棒打拍子，棒尖拖一串金点——「预备——起」「听我的」",
+      "outfit": null,
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 90,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-conducting.gif",
+          "png": "300/clawd-conducting.png",
+          "gifBytes": 77378,
+          "pngBytes": 1188,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-conducting.gif",
+          "png": "408/clawd-conducting.png",
+          "gifBytes": 86815,
+          "pngBytes": 1473,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-conducting.gif",
+          "png": "618/clawd-conducting.png",
+          "gifBytes": 169478,
+          "pngBytes": 3196,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "drums-playing",
+      "label": "打鼓",
+      "description": "左边小鼓右边小镲，两根鼓棒举高砸下去、镲一闪——「咚咚锵」「燃起来了」",
+      "outfit": null,
+      "stickerFrame": 22,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 22,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 82,
+        "side": 267
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-drums-playing.gif",
+          "png": "300/clawd-drums-playing.png",
+          "gifBytes": 61636,
+          "pngBytes": 1223,
+          "fill": 0.85
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-drums-playing.gif",
+          "png": "408/clawd-drums-playing.png",
+          "gifBytes": 69844,
+          "pngBytes": 1521,
+          "fill": 0.63
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-drums-playing.gif",
+          "png": "618/clawd-drums-playing.png",
+          "gifBytes": 134640,
+          "pngBytes": 3294,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "listening-sway",
+      "label": "坐着听",
+      "description": "坐在小琴凳上半眯着眼左右慢慢摇，身边飘音符——「在听」「好听」「陪你听歌」",
+      "outfit": null,
+      "stickerFrame": 12,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 12,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 24,
+        "top": 92,
+        "side": 252
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-listening-sway.gif",
+          "png": "300/clawd-listening-sway.png",
+          "gifBytes": 59452,
+          "pngBytes": 1136,
+          "fill": 0.8
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-listening-sway.gif",
+          "png": "408/clawd-listening-sway.png",
+          "gifBytes": 68350,
+          "pngBytes": 1430,
+          "fill": 0.59
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-listening-sway.gif",
+          "png": "618/clawd-listening-sway.png",
+          "gifBytes": 129320,
+          "pngBytes": 2989,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "piano-playing",
+      "label": "弹琴",
+      "description": "坐在小琴凳上弹一排小琴键，帽子跟着拍子点，使劲的时候两只手举高砸下去——「在弹琴」「这首给你」",
+      "outfit": null,
+      "stickerFrame": 21,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 21,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 92,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-piano-playing.gif",
+          "png": "300/clawd-piano-playing.png",
+          "gifBytes": 56048,
+          "pngBytes": 1152,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-piano-playing.gif",
+          "png": "408/clawd-piano-playing.png",
+          "gifBytes": 64243,
+          "pngBytes": 1447,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-piano-playing.gif",
+          "png": "618/clawd-piano-playing.png",
+          "gifBytes": 122942,
+          "pngBytes": 3279,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "strings-playing",
+      "label": "拉小提琴",
+      "description": "抵着一把小提琴、右手拉着长弓，半眯着眼拉得入神——「在拉琴」「给你拉一首」",
+      "outfit": null,
+      "stickerFrame": 6,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 6,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 4,
+        "top": 98,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-strings-playing.gif",
+          "png": "300/clawd-strings-playing.png",
+          "gifBytes": 66446,
+          "pngBytes": 1216,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-strings-playing.gif",
+          "png": "408/clawd-strings-playing.png",
+          "gifBytes": 75219,
+          "pngBytes": 1510,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-strings-playing.gif",
+          "png": "618/clawd-strings-playing.png",
+          "gifBytes": 145113,
+          "pngBytes": 3171,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "bell",
+      "label": "摇铃铛",
+      "description": "右手提着小金铃一抖一收地摇，铃舌甩到哪边哪边冒音符，最后高高举起叮一下——「叮叮当」「圣诞快乐」",
+      "outfit": null,
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 67,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-bell.gif",
+          "png": "300/clawd-bell.png",
+          "gifBytes": 66423,
+          "pngBytes": 1245,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-bell.gif",
+          "png": "408/clawd-bell.png",
+          "gifBytes": 75688,
+          "pngBytes": 1542,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-bell.gif",
+          "png": "618/clawd-bell.png",
+          "gifBytes": 144690,
+          "pngBytes": 3277,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "mail",
+      "label": "送信",
+      "description": "掀开包盖抽出一封火漆信，举过头顶亮一颗星，再捧到身前往前一递——「有你的信」「给你」",
+      "outfit": null,
+      "stickerFrame": 18,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 18,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 63,
+        "top": 89,
+        "side": 190
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-mail.gif",
+          "png": "300/clawd-mail.png",
+          "gifBytes": 61194,
+          "pngBytes": 1237,
+          "fill": 0.59
+        },
+        "408": {
+          "scale": 2,
+          "gif": "408/clawd-mail.gif",
+          "png": "408/clawd-mail.png",
+          "gifBytes": 108686,
+          "pngBytes": 2311,
+          "fill": 0.87
+        },
+        "618": {
+          "scale": 3,
+          "gif": "618/clawd-mail.gif",
+          "png": "618/clawd-mail.png",
+          "gifBytes": 169940,
+          "pngBytes": 4406,
+          "fill": 0.86
+        }
+      }
+    },
+    {
+      "id": "present",
+      "label": "送礼物",
+      "description": "把系着金蝴蝶结的红礼物盒托过头顶晃两下，转个身捧过去、眯着眼笑——「送你」「圣诞礼物」「节日快乐」",
+      "outfit": null,
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 70,
+        "side": 227
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-present.gif",
+          "png": "300/clawd-present.png",
+          "gifBytes": 54299,
+          "pngBytes": 1141,
+          "fill": 0.72
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-present.gif",
+          "png": "408/clawd-present.png",
+          "gifBytes": 61420,
+          "pngBytes": 1445,
+          "fill": 0.53
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-present.gif",
+          "png": "618/clawd-present.png",
+          "gifBytes": 117678,
+          "pngBytes": 3120,
+          "fill": 0.7
+        }
+      }
+    },
+    {
+      "id": "skating",
+      "label": "溜冰",
+      "description": "穿着冰刀一左一右地蹬，转两圈差点摔、一扑稳住——「去溜冰啦」「滑起来」「差点摔了」",
+      "outfit": null,
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 0,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 29,
+        "top": 95,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-skating.gif",
+          "png": "300/clawd-skating.png",
+          "gifBytes": 147518,
+          "pngBytes": 1291,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-skating.gif",
+          "png": "408/clawd-skating.png",
+          "gifBytes": 165075,
+          "pngBytes": 1574,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-skating.gif",
+          "png": "618/clawd-skating.png",
+          "gifBytes": 319490,
+          "pngBytes": 3434,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "snowboard",
+      "label": "滑雪板",
+      "description": "踩着滑雪板蹬起来、板底炸开两团雪，半空往后翻一整圈——「冲呀」「下雪啦」「玩疯了」",
+      "outfit": null,
+      "stickerFrame": 11,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 11,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 4,
+        "top": 35,
+        "side": 292
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-snowboard.gif",
+          "png": "300/clawd-snowboard.png",
+          "gifBytes": 109105,
+          "pngBytes": 1403,
+          "fill": 0.93
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-snowboard.gif",
+          "png": "408/clawd-snowboard.png",
+          "gifBytes": 119519,
+          "pngBytes": 1707,
+          "fill": 0.69
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-snowboard.gif",
+          "png": "618/clawd-snowboard.png",
+          "gifBytes": 240515,
+          "pngBytes": 3637,
+          "fill": 0.91
+        }
+      }
+    },
+    {
+      "id": "snowman",
+      "label": "堆雪人",
+      "description": "光着脑袋眯眼笑，两只手在他和雪人中间「啪、啪」地拍，雪人戴着他的帽子——「堆好啦」「下雪啦」「圣诞快乐」",
+      "outfit": null,
+      "stickerFrame": 63,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 62,
+        "to": 66,
+        "startsAt": 63,
+        "frameCount": 5,
+        "durationMs": 340
+      },
+      "box": {
+        "left": 19,
+        "top": 82,
+        "side": 282
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "300/clawd-snowman.gif",
+          "png": "300/clawd-snowman.png",
+          "gifBytes": 9284,
+          "pngBytes": 1406,
+          "fill": 0.9
+        },
+        "408": {
+          "scale": 1,
+          "gif": "408/clawd-snowman.gif",
+          "png": "408/clawd-snowman.png",
+          "gifBytes": 10154,
+          "pngBytes": 1738,
+          "fill": 0.66
+        },
+        "618": {
+          "scale": 2,
+          "gif": "618/clawd-snowman.gif",
+          "png": "618/clawd-snowman.png",
+          "gifBytes": 20546,
+          "pngBytes": 3748,
+          "fill": 0.87
+        }
+      }
+    },
+    {
       "id": "idle",
       "label": "待机",
       "description": "站着眨眨眼，帽子跟着一口气起落——什么都不用说，「我在」",
@@ -4531,6 +5189,664 @@
           "gifBytes": 123390,
           "pngBytes": 4226,
           "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "bass-playing",
+      "label": "拨低音提琴",
+      "description": "抱着一把比他还高的低音提琴拨弦，拨一下身子一沉——「咚」「来点低音」",
+      "outfit": "aviator",
+      "stickerFrame": 4,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 4,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": -1,
+        "top": 77,
+        "side": 222
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-bass-playing.gif",
+          "png": "aviator/300/clawd-bass-playing.png",
+          "gifBytes": 80916,
+          "pngBytes": 1268,
+          "fill": 0.7
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-bass-playing.gif",
+          "png": "aviator/408/clawd-bass-playing.png",
+          "gifBytes": 90223,
+          "pngBytes": 1584,
+          "fill": 0.51
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-bass-playing.gif",
+          "png": "aviator/618/clawd-bass-playing.png",
+          "gifBytes": 174120,
+          "pngBytes": 3497,
+          "fill": 0.68
+        }
+      }
+    },
+    {
+      "id": "bow",
+      "label": "谢幕鞠躬",
+      "description": "两只手一张「当当」，然后右手按着胸口深深鞠一躬——「谢谢」「谢幕」「献丑了」",
+      "outfit": "aviator",
+      "stickerFrame": 9,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 9,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 34,
+        "top": 100,
+        "side": 237
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-bow.gif",
+          "png": "aviator/300/clawd-bow.png",
+          "gifBytes": 35701,
+          "pngBytes": 959,
+          "fill": 0.75
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-bow.gif",
+          "png": "aviator/408/clawd-bow.png",
+          "gifBytes": 40884,
+          "pngBytes": 1268,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-bow.gif",
+          "png": "aviator/618/clawd-bow.png",
+          "gifBytes": 76177,
+          "pngBytes": 2764,
+          "fill": 0.73
+        }
+      }
+    },
+    {
+      "id": "composing",
+      "label": "伏案写谱",
+      "description": "伏在书桌前拿羽毛笔往五线谱上写音，抬头想一下冒出一颗音符——「在写曲子」「想到了」",
+      "outfit": "aviator",
+      "stickerFrame": 15,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 15,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 74,
+        "top": 103,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-composing.gif",
+          "png": "aviator/300/clawd-composing.png",
+          "gifBytes": 26637,
+          "pngBytes": 1261,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-composing.gif",
+          "png": "aviator/408/clawd-composing.png",
+          "gifBytes": 29694,
+          "pngBytes": 1571,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-composing.gif",
+          "png": "aviator/618/clawd-composing.png",
+          "gifBytes": 55586,
+          "pngBytes": 3522,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "conducting",
+      "label": "指挥",
+      "description": "站在小指挥台上举着指挥棒打拍子，棒尖拖一串金点——「预备——起」「听我的」",
+      "outfit": "aviator",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 90,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-conducting.gif",
+          "png": "aviator/300/clawd-conducting.png",
+          "gifBytes": 85859,
+          "pngBytes": 1148,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-conducting.gif",
+          "png": "aviator/408/clawd-conducting.png",
+          "gifBytes": 95311,
+          "pngBytes": 1451,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-conducting.gif",
+          "png": "aviator/618/clawd-conducting.png",
+          "gifBytes": 188500,
+          "pngBytes": 3240,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "drums-playing",
+      "label": "打鼓",
+      "description": "左边小鼓右边小镲，两根鼓棒举高砸下去、镲一闪——「咚咚锵」「燃起来了」",
+      "outfit": "aviator",
+      "stickerFrame": 22,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 22,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 82,
+        "side": 267
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-drums-playing.gif",
+          "png": "aviator/300/clawd-drums-playing.png",
+          "gifBytes": 69809,
+          "pngBytes": 1185,
+          "fill": 0.85
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-drums-playing.gif",
+          "png": "aviator/408/clawd-drums-playing.png",
+          "gifBytes": 78041,
+          "pngBytes": 1483,
+          "fill": 0.63
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-drums-playing.gif",
+          "png": "aviator/618/clawd-drums-playing.png",
+          "gifBytes": 149547,
+          "pngBytes": 3313,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "listening-sway",
+      "label": "坐着听",
+      "description": "坐在小琴凳上半眯着眼左右慢慢摇，身边飘音符——「在听」「好听」「陪你听歌」",
+      "outfit": "aviator",
+      "stickerFrame": 12,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 12,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 24,
+        "top": 92,
+        "side": 252
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-listening-sway.gif",
+          "png": "aviator/300/clawd-listening-sway.png",
+          "gifBytes": 64888,
+          "pngBytes": 1073,
+          "fill": 0.8
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-listening-sway.gif",
+          "png": "aviator/408/clawd-listening-sway.png",
+          "gifBytes": 73755,
+          "pngBytes": 1369,
+          "fill": 0.59
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-listening-sway.gif",
+          "png": "aviator/618/clawd-listening-sway.png",
+          "gifBytes": 141153,
+          "pngBytes": 3000,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "piano-playing",
+      "label": "弹琴",
+      "description": "坐在小琴凳上弹一排小琴键，帽子跟着拍子点，使劲的时候两只手举高砸下去——「在弹琴」「这首给你」",
+      "outfit": "aviator",
+      "stickerFrame": 21,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 21,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 92,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-piano-playing.gif",
+          "png": "aviator/300/clawd-piano-playing.png",
+          "gifBytes": 64232,
+          "pngBytes": 1216,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-piano-playing.gif",
+          "png": "aviator/408/clawd-piano-playing.png",
+          "gifBytes": 72455,
+          "pngBytes": 1511,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-piano-playing.gif",
+          "png": "aviator/618/clawd-piano-playing.png",
+          "gifBytes": 141173,
+          "pngBytes": 3467,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "strings-playing",
+      "label": "拉小提琴",
+      "description": "抵着一把小提琴、右手拉着长弓，半眯着眼拉得入神——「在拉琴」「给你拉一首」",
+      "outfit": "aviator",
+      "stickerFrame": 6,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 6,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 4,
+        "top": 98,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-strings-playing.gif",
+          "png": "aviator/300/clawd-strings-playing.png",
+          "gifBytes": 84074,
+          "pngBytes": 1212,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-strings-playing.gif",
+          "png": "aviator/408/clawd-strings-playing.png",
+          "gifBytes": 93456,
+          "pngBytes": 1523,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-strings-playing.gif",
+          "png": "aviator/618/clawd-strings-playing.png",
+          "gifBytes": 181013,
+          "pngBytes": 3295,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "bell",
+      "label": "摇铃铛",
+      "description": "右手提着小金铃一抖一收地摇，铃舌甩到哪边哪边冒音符，最后高高举起叮一下——「叮叮当」「圣诞快乐」",
+      "outfit": "aviator",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 67,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-bell.gif",
+          "png": "aviator/300/clawd-bell.png",
+          "gifBytes": 77844,
+          "pngBytes": 1229,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-bell.gif",
+          "png": "aviator/408/clawd-bell.png",
+          "gifBytes": 87126,
+          "pngBytes": 1536,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-bell.gif",
+          "png": "aviator/618/clawd-bell.png",
+          "gifBytes": 166644,
+          "pngBytes": 3357,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "mail",
+      "label": "送信",
+      "description": "掀开包盖抽出一封火漆信，举过头顶亮一颗星，再捧到身前往前一递——「有你的信」「给你」",
+      "outfit": "aviator",
+      "stickerFrame": 18,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 18,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 63,
+        "top": 89,
+        "side": 190
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-mail.gif",
+          "png": "aviator/300/clawd-mail.png",
+          "gifBytes": 68940,
+          "pngBytes": 1218,
+          "fill": 0.59
+        },
+        "408": {
+          "scale": 2,
+          "gif": "aviator/408/clawd-mail.gif",
+          "png": "aviator/408/clawd-mail.png",
+          "gifBytes": 124465,
+          "pngBytes": 2398,
+          "fill": 0.87
+        },
+        "618": {
+          "scale": 3,
+          "gif": "aviator/618/clawd-mail.gif",
+          "png": "aviator/618/clawd-mail.png",
+          "gifBytes": 193863,
+          "pngBytes": 4704,
+          "fill": 0.86
+        }
+      }
+    },
+    {
+      "id": "present",
+      "label": "送礼物",
+      "description": "把系着金蝴蝶结的红礼物盒托过头顶晃两下，转个身捧过去、眯着眼笑——「送你」「圣诞礼物」「节日快乐」",
+      "outfit": "aviator",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 70,
+        "side": 227
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-present.gif",
+          "png": "aviator/300/clawd-present.png",
+          "gifBytes": 61357,
+          "pngBytes": 1154,
+          "fill": 0.72
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-present.gif",
+          "png": "aviator/408/clawd-present.png",
+          "gifBytes": 68473,
+          "pngBytes": 1464,
+          "fill": 0.53
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-present.gif",
+          "png": "aviator/618/clawd-present.png",
+          "gifBytes": 130025,
+          "pngBytes": 3239,
+          "fill": 0.7
+        }
+      }
+    },
+    {
+      "id": "skating",
+      "label": "溜冰",
+      "description": "穿着冰刀一左一右地蹬，转两圈差点摔、一扑稳住——「去溜冰啦」「滑起来」「差点摔了」",
+      "outfit": "aviator",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 0,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 29,
+        "top": 95,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-skating.gif",
+          "png": "aviator/300/clawd-skating.png",
+          "gifBytes": 162374,
+          "pngBytes": 1267,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-skating.gif",
+          "png": "aviator/408/clawd-skating.png",
+          "gifBytes": 179929,
+          "pngBytes": 1574,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-skating.gif",
+          "png": "aviator/618/clawd-skating.png",
+          "gifBytes": 350511,
+          "pngBytes": 3534,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "snowboard",
+      "label": "滑雪板",
+      "description": "踩着滑雪板蹬起来、板底炸开两团雪，半空往后翻一整圈——「冲呀」「下雪啦」「玩疯了」",
+      "outfit": "aviator",
+      "stickerFrame": 11,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 11,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 4,
+        "top": 35,
+        "side": 292
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-snowboard.gif",
+          "png": "aviator/300/clawd-snowboard.png",
+          "gifBytes": 118716,
+          "pngBytes": 1373,
+          "fill": 0.93
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-snowboard.gif",
+          "png": "aviator/408/clawd-snowboard.png",
+          "gifBytes": 129187,
+          "pngBytes": 1691,
+          "fill": 0.69
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-snowboard.gif",
+          "png": "aviator/618/clawd-snowboard.png",
+          "gifBytes": 261420,
+          "pngBytes": 3723,
+          "fill": 0.91
+        }
+      }
+    },
+    {
+      "id": "snowman",
+      "label": "堆雪人",
+      "description": "光着脑袋眯眼笑，两只手在他和雪人中间「啪、啪」地拍，雪人戴着他的帽子——「堆好啦」「下雪啦」「圣诞快乐」",
+      "outfit": "aviator",
+      "stickerFrame": 63,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 62,
+        "to": 66,
+        "startsAt": 63,
+        "frameCount": 5,
+        "durationMs": 340
+      },
+      "box": {
+        "left": 19,
+        "top": 82,
+        "side": 282
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "aviator/300/clawd-snowman.gif",
+          "png": "aviator/300/clawd-snowman.png",
+          "gifBytes": 9939,
+          "pngBytes": 1389,
+          "fill": 0.9
+        },
+        "408": {
+          "scale": 1,
+          "gif": "aviator/408/clawd-snowman.gif",
+          "png": "aviator/408/clawd-snowman.png",
+          "gifBytes": 10813,
+          "pngBytes": 1723,
+          "fill": 0.66
+        },
+        "618": {
+          "scale": 2,
+          "gif": "aviator/618/clawd-snowman.gif",
+          "png": "aviator/618/clawd-snowman.png",
+          "gifBytes": 21731,
+          "pngBytes": 3752,
+          "fill": 0.87
         }
       }
     },
@@ -6791,6 +8107,3578 @@
       }
     },
     {
+      "id": "bass-playing",
+      "label": "拨低音提琴",
+      "description": "抱着一把比他还高的低音提琴拨弦，拨一下身子一沉——「咚」「来点低音」",
+      "outfit": "beret",
+      "stickerFrame": 4,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 4,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": -1,
+        "top": 75,
+        "side": 226
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-bass-playing.gif",
+          "png": "beret/300/clawd-bass-playing.png",
+          "gifBytes": 81002,
+          "pngBytes": 1366,
+          "fill": 0.71
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-bass-playing.gif",
+          "png": "beret/408/clawd-bass-playing.png",
+          "gifBytes": 90313,
+          "pngBytes": 1672,
+          "fill": 0.52
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-bass-playing.gif",
+          "png": "beret/618/clawd-bass-playing.png",
+          "gifBytes": 174814,
+          "pngBytes": 3609,
+          "fill": 0.69
+        }
+      }
+    },
+    {
+      "id": "bow",
+      "label": "谢幕鞠躬",
+      "description": "两只手一张「当当」，然后右手按着胸口深深鞠一躬——「谢谢」「谢幕」「献丑了」",
+      "outfit": "beret",
+      "stickerFrame": 9,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 9,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 34,
+        "top": 97,
+        "side": 237
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-bow.gif",
+          "png": "beret/300/clawd-bow.png",
+          "gifBytes": 38350,
+          "pngBytes": 1073,
+          "fill": 0.75
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-bow.gif",
+          "png": "beret/408/clawd-bow.png",
+          "gifBytes": 43500,
+          "pngBytes": 1359,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-bow.gif",
+          "png": "beret/618/clawd-bow.png",
+          "gifBytes": 80573,
+          "pngBytes": 2916,
+          "fill": 0.73
+        }
+      }
+    },
+    {
+      "id": "composing",
+      "label": "伏案写谱",
+      "description": "伏在书桌前拿羽毛笔往五线谱上写音，抬头想一下冒出一颗音符——「在写曲子」「想到了」",
+      "outfit": "beret",
+      "stickerFrame": 15,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 15,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 74,
+        "top": 103,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-composing.gif",
+          "png": "beret/300/clawd-composing.png",
+          "gifBytes": 28259,
+          "pngBytes": 1304,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-composing.gif",
+          "png": "beret/408/clawd-composing.png",
+          "gifBytes": 31314,
+          "pngBytes": 1626,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-composing.gif",
+          "png": "beret/618/clawd-composing.png",
+          "gifBytes": 56543,
+          "pngBytes": 3554,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "conducting",
+      "label": "指挥",
+      "description": "站在小指挥台上举着指挥棒打拍子，棒尖拖一串金点——「预备——起」「听我的」",
+      "outfit": "beret",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 90,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-conducting.gif",
+          "png": "beret/300/clawd-conducting.png",
+          "gifBytes": 90374,
+          "pngBytes": 1251,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-conducting.gif",
+          "png": "beret/408/clawd-conducting.png",
+          "gifBytes": 99875,
+          "pngBytes": 1553,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-conducting.gif",
+          "png": "beret/618/clawd-conducting.png",
+          "gifBytes": 194530,
+          "pngBytes": 3351,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "drums-playing",
+      "label": "打鼓",
+      "description": "左边小鼓右边小镲，两根鼓棒举高砸下去、镲一闪——「咚咚锵」「燃起来了」",
+      "outfit": "beret",
+      "stickerFrame": 22,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 22,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 82,
+        "side": 267
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-drums-playing.gif",
+          "png": "beret/300/clawd-drums-playing.png",
+          "gifBytes": 70847,
+          "pngBytes": 1288,
+          "fill": 0.85
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-drums-playing.gif",
+          "png": "beret/408/clawd-drums-playing.png",
+          "gifBytes": 79049,
+          "pngBytes": 1591,
+          "fill": 0.63
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-drums-playing.gif",
+          "png": "beret/618/clawd-drums-playing.png",
+          "gifBytes": 151811,
+          "pngBytes": 3448,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "listening-sway",
+      "label": "坐着听",
+      "description": "坐在小琴凳上半眯着眼左右慢慢摇，身边飘音符——「在听」「好听」「陪你听歌」",
+      "outfit": "beret",
+      "stickerFrame": 12,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 12,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 24,
+        "top": 90,
+        "side": 252
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-listening-sway.gif",
+          "png": "beret/300/clawd-listening-sway.png",
+          "gifBytes": 67643,
+          "pngBytes": 1172,
+          "fill": 0.8
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-listening-sway.gif",
+          "png": "beret/408/clawd-listening-sway.png",
+          "gifBytes": 76558,
+          "pngBytes": 1475,
+          "fill": 0.59
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-listening-sway.gif",
+          "png": "beret/618/clawd-listening-sway.png",
+          "gifBytes": 144415,
+          "pngBytes": 3117,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "piano-playing",
+      "label": "弹琴",
+      "description": "坐在小琴凳上弹一排小琴键，帽子跟着拍子点，使劲的时候两只手举高砸下去——「在弹琴」「这首给你」",
+      "outfit": "beret",
+      "stickerFrame": 21,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 21,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 90,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-piano-playing.gif",
+          "png": "beret/300/clawd-piano-playing.png",
+          "gifBytes": 61771,
+          "pngBytes": 1251,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-piano-playing.gif",
+          "png": "beret/408/clawd-piano-playing.png",
+          "gifBytes": 70002,
+          "pngBytes": 1545,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-piano-playing.gif",
+          "png": "beret/618/clawd-piano-playing.png",
+          "gifBytes": 135347,
+          "pngBytes": 3502,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "strings-playing",
+      "label": "拉小提琴",
+      "description": "抵着一把小提琴、右手拉着长弓，半眯着眼拉得入神——「在拉琴」「给你拉一首」",
+      "outfit": "beret",
+      "stickerFrame": 6,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 6,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 4,
+        "top": 97,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-strings-playing.gif",
+          "png": "beret/300/clawd-strings-playing.png",
+          "gifBytes": 78168,
+          "pngBytes": 1291,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-strings-playing.gif",
+          "png": "beret/408/clawd-strings-playing.png",
+          "gifBytes": 86945,
+          "pngBytes": 1594,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-strings-playing.gif",
+          "png": "beret/618/clawd-strings-playing.png",
+          "gifBytes": 167774,
+          "pngBytes": 3369,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "bell",
+      "label": "摇铃铛",
+      "description": "右手提着小金铃一抖一收地摇，铃舌甩到哪边哪边冒音符，最后高高举起叮一下——「叮叮当」「圣诞快乐」",
+      "outfit": "beret",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 67,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-bell.gif",
+          "png": "beret/300/clawd-bell.png",
+          "gifBytes": 77632,
+          "pngBytes": 1312,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-bell.gif",
+          "png": "beret/408/clawd-bell.png",
+          "gifBytes": 86948,
+          "pngBytes": 1612,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-bell.gif",
+          "png": "beret/618/clawd-bell.png",
+          "gifBytes": 166290,
+          "pngBytes": 3467,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "mail",
+      "label": "送信",
+      "description": "掀开包盖抽出一封火漆信，举过头顶亮一颗星，再捧到身前往前一递——「有你的信」「给你」",
+      "outfit": "beret",
+      "stickerFrame": 18,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 18,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 63,
+        "top": 89,
+        "side": 190
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-mail.gif",
+          "png": "beret/300/clawd-mail.png",
+          "gifBytes": 71514,
+          "pngBytes": 1301,
+          "fill": 0.59
+        },
+        "408": {
+          "scale": 2,
+          "gif": "beret/408/clawd-mail.gif",
+          "png": "beret/408/clawd-mail.png",
+          "gifBytes": 128295,
+          "pngBytes": 2492,
+          "fill": 0.87
+        },
+        "618": {
+          "scale": 3,
+          "gif": "beret/618/clawd-mail.gif",
+          "png": "beret/618/clawd-mail.png",
+          "gifBytes": 198893,
+          "pngBytes": 4737,
+          "fill": 0.86
+        }
+      }
+    },
+    {
+      "id": "present",
+      "label": "送礼物",
+      "description": "把系着金蝴蝶结的红礼物盒托过头顶晃两下，转个身捧过去、眯着眼笑——「送你」「圣诞礼物」「节日快乐」",
+      "outfit": "beret",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 70,
+        "side": 227
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-present.gif",
+          "png": "beret/300/clawd-present.png",
+          "gifBytes": 63462,
+          "pngBytes": 1228,
+          "fill": 0.72
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-present.gif",
+          "png": "beret/408/clawd-present.png",
+          "gifBytes": 70606,
+          "pngBytes": 1529,
+          "fill": 0.53
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-present.gif",
+          "png": "beret/618/clawd-present.png",
+          "gifBytes": 134754,
+          "pngBytes": 3326,
+          "fill": 0.7
+        }
+      }
+    },
+    {
+      "id": "skating",
+      "label": "溜冰",
+      "description": "穿着冰刀一左一右地蹬，转两圈差点摔、一扑稳住——「去溜冰啦」「滑起来」「差点摔了」",
+      "outfit": "beret",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 0,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 29,
+        "top": 92,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-skating.gif",
+          "png": "beret/300/clawd-skating.png",
+          "gifBytes": 164512,
+          "pngBytes": 1351,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-skating.gif",
+          "png": "beret/408/clawd-skating.png",
+          "gifBytes": 182147,
+          "pngBytes": 1644,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-skating.gif",
+          "png": "beret/618/clawd-skating.png",
+          "gifBytes": 355129,
+          "pngBytes": 3619,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "snowboard",
+      "label": "滑雪板",
+      "description": "踩着滑雪板蹬起来、板底炸开两团雪，半空往后翻一整圈——「冲呀」「下雪啦」「玩疯了」",
+      "outfit": "beret",
+      "stickerFrame": 11,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 11,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 4,
+        "top": 35,
+        "side": 292
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-snowboard.gif",
+          "png": "beret/300/clawd-snowboard.png",
+          "gifBytes": 119386,
+          "pngBytes": 1452,
+          "fill": 0.93
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-snowboard.gif",
+          "png": "beret/408/clawd-snowboard.png",
+          "gifBytes": 129874,
+          "pngBytes": 1759,
+          "fill": 0.69
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-snowboard.gif",
+          "png": "beret/618/clawd-snowboard.png",
+          "gifBytes": 263067,
+          "pngBytes": 3819,
+          "fill": 0.91
+        }
+      }
+    },
+    {
+      "id": "snowman",
+      "label": "堆雪人",
+      "description": "光着脑袋眯眼笑，两只手在他和雪人中间「啪、啪」地拍，雪人戴着他的帽子——「堆好啦」「下雪啦」「圣诞快乐」",
+      "outfit": "beret",
+      "stickerFrame": 63,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 62,
+        "to": 66,
+        "startsAt": 63,
+        "frameCount": 5,
+        "durationMs": 340
+      },
+      "box": {
+        "left": 19,
+        "top": 81,
+        "side": 282
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "beret/300/clawd-snowman.gif",
+          "png": "beret/300/clawd-snowman.png",
+          "gifBytes": 10167,
+          "pngBytes": 1467,
+          "fill": 0.9
+        },
+        "408": {
+          "scale": 1,
+          "gif": "beret/408/clawd-snowman.gif",
+          "png": "beret/408/clawd-snowman.png",
+          "gifBytes": 11065,
+          "pngBytes": 1795,
+          "fill": 0.66
+        },
+        "618": {
+          "scale": 2,
+          "gif": "beret/618/clawd-snowman.gif",
+          "png": "beret/618/clawd-snowman.png",
+          "gifBytes": 22211,
+          "pngBytes": 3837,
+          "fill": 0.87
+        }
+      }
+    },
+    {
+      "id": "idle",
+      "label": "待机",
+      "description": "站着眨眨眼，帽子跟着一口气起落——什么都不用说，「我在」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 0,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 132,
+        "side": 172
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-idle.gif",
+          "png": "christmas/300/clawd-idle.png",
+          "gifBytes": 28515,
+          "pngBytes": 1092,
+          "fill": 0.53
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-idle.gif",
+          "png": "christmas/408/clawd-idle.png",
+          "gifBytes": 49158,
+          "pngBytes": 2036,
+          "fill": 0.78
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-idle.gif",
+          "png": "christmas/618/clawd-idle.png",
+          "gifBytes": 74688,
+          "pngBytes": 3855,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "typing",
+      "label": "打字",
+      "description": "低头噼里啪啦敲键盘，一个字一个字蹦起来——在写东西、在忙、「等我一下」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 60,
+        "top": 102,
+        "side": 180
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-typing.gif",
+          "png": "christmas/300/clawd-typing.png",
+          "gifBytes": 69321,
+          "pngBytes": 1278,
+          "fill": 0.56
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-typing.gif",
+          "png": "christmas/408/clawd-typing.png",
+          "gifBytes": 135147,
+          "pngBytes": 2437,
+          "fill": 0.82
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-typing.gif",
+          "png": "christmas/618/clawd-typing.png",
+          "gifBytes": 218951,
+          "pngBytes": 4669,
+          "fill": 0.82
+        }
+      }
+    },
+    {
+      "id": "thinking",
+      "label": "看怀表",
+      "description": "举着怀表盯着看——「我想想」「几点啦」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 60,
+        "top": 122,
+        "side": 197
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-thinking.gif",
+          "png": "christmas/300/clawd-thinking.png",
+          "gifBytes": 44480,
+          "pngBytes": 1254,
+          "fill": 0.62
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-thinking.gif",
+          "png": "christmas/408/clawd-thinking.png",
+          "gifBytes": 82350,
+          "pngBytes": 2278,
+          "fill": 0.91
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-thinking.gif",
+          "png": "christmas/618/clawd-thinking.png",
+          "gifBytes": 130298,
+          "pngBytes": 4266,
+          "fill": 0.9
+        }
+      }
+    },
+    {
+      "id": "happy",
+      "label": "开心",
+      "description": "蹦两下、落地压扁——「好耶」「太好了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 51,
+        "top": 90,
+        "side": 198
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-happy.gif",
+          "png": "christmas/300/clawd-happy.png",
+          "gifBytes": 78000,
+          "pngBytes": 1191,
+          "fill": 0.62
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-happy.gif",
+          "png": "christmas/408/clawd-happy.png",
+          "gifBytes": 148605,
+          "pngBytes": 2234,
+          "fill": 0.91
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-happy.gif",
+          "png": "christmas/618/clawd-happy.png",
+          "gifBytes": 234880,
+          "pngBytes": 4255,
+          "fill": 0.9
+        }
+      }
+    },
+    {
+      "id": "notification",
+      "label": "摇铃通知",
+      "description": "摇着铃举一封封了蜡的信——「有你的信」「叮，来消息了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 0,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 36,
+        "top": 103,
+        "side": 235
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-notification.gif",
+          "png": "christmas/300/clawd-notification.png",
+          "gifBytes": 85759,
+          "pngBytes": 1293,
+          "fill": 0.74
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-notification.gif",
+          "png": "christmas/408/clawd-notification.png",
+          "gifBytes": 94174,
+          "pngBytes": 1612,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-notification.gif",
+          "png": "christmas/618/clawd-notification.png",
+          "gifBytes": 180040,
+          "pngBytes": 3313,
+          "fill": 0.72
+        }
+      }
+    },
+    {
+      "id": "sleeping",
+      "label": "睡着",
+      "description": "帽子摘在地上，趴着冒 Z——「晚安」「困了，我先睡」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 85,
+        "top": 124,
+        "side": 202
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-sleeping.gif",
+          "png": "christmas/300/clawd-sleeping.png",
+          "gifBytes": 47073,
+          "pngBytes": 972,
+          "fill": 0.63
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-sleeping.gif",
+          "png": "christmas/408/clawd-sleeping.png",
+          "gifBytes": 82796,
+          "pngBytes": 1715,
+          "fill": 0.93
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-sleeping.gif",
+          "png": "christmas/618/clawd-sleeping.png",
+          "gifBytes": 129440,
+          "pngBytes": 3277,
+          "fill": 0.92
+        }
+      }
+    },
+    {
+      "id": "building",
+      "label": "搭建",
+      "description": "抡着锤子一下一下敲——「在修」「在搭」「干活中」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 60,
+        "top": 82,
+        "side": 236
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-building.gif",
+          "png": "christmas/300/clawd-building.png",
+          "gifBytes": 59242,
+          "pngBytes": 1258,
+          "fill": 0.75
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-building.gif",
+          "png": "christmas/408/clawd-building.png",
+          "gifBytes": 65825,
+          "pngBytes": 1562,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-building.gif",
+          "png": "christmas/618/clawd-building.png",
+          "gifBytes": 126011,
+          "pngBytes": 3326,
+          "fill": 0.72
+        }
+      }
+    },
+    {
+      "id": "juggling",
+      "label": "抛接",
+      "description": "两只手轮流抛接——「忙得团团转」「手上好多事」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 48,
+        "top": 90,
+        "side": 204
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-juggling.gif",
+          "png": "christmas/300/clawd-juggling.png",
+          "gifBytes": 89228,
+          "pngBytes": 1213,
+          "fill": 0.64
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-juggling.gif",
+          "png": "christmas/408/clawd-juggling.png",
+          "gifBytes": 172151,
+          "pngBytes": 2260,
+          "fill": 0.94
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-juggling.gif",
+          "png": "christmas/618/clawd-juggling.png",
+          "gifBytes": 275671,
+          "pngBytes": 4336,
+          "fill": 0.93
+        }
+      }
+    },
+    {
+      "id": "sweeping",
+      "label": "打扫",
+      "description": "拿扫帚四拍地扫——「收拾一下」「打扫干净了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 60,
+        "top": 120,
+        "side": 219
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-sweeping.gif",
+          "png": "christmas/300/clawd-sweeping.png",
+          "gifBytes": 60647,
+          "pngBytes": 1325,
+          "fill": 0.69
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-sweeping.gif",
+          "png": "christmas/408/clawd-sweeping.png",
+          "gifBytes": 67242,
+          "pngBytes": 1631,
+          "fill": 0.51
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-sweeping.gif",
+          "png": "christmas/618/clawd-sweeping.png",
+          "gifBytes": 129984,
+          "pngBytes": 3268,
+          "fill": 0.67
+        }
+      }
+    },
+    {
+      "id": "carrying",
+      "label": "搬运",
+      "description": "沉一下、提起来、扛上肩——「我来扛」「搬过来啦」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 57,
+        "top": 126,
+        "side": 186
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-carrying.gif",
+          "png": "christmas/300/clawd-carrying.png",
+          "gifBytes": 41946,
+          "pngBytes": 1018,
+          "fill": 0.58
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-carrying.gif",
+          "png": "christmas/408/clawd-carrying.png",
+          "gifBytes": 76947,
+          "pngBytes": 2028,
+          "fill": 0.85
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-carrying.gif",
+          "png": "christmas/618/clawd-carrying.png",
+          "gifBytes": 120030,
+          "pngBytes": 4020,
+          "fill": 0.84
+        }
+      }
+    },
+    {
+      "id": "error",
+      "label": "报错",
+      "description": "吓得一蹦、帽子飞离头顶、头顶一根红「!」——「坏了」「出错了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 88,
+        "side": 192
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-error.gif",
+          "png": "christmas/300/clawd-error.png",
+          "gifBytes": 44082,
+          "pngBytes": 1154,
+          "fill": 0.6
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-error.gif",
+          "png": "christmas/408/clawd-error.png",
+          "gifBytes": 80785,
+          "pngBytes": 2185,
+          "fill": 0.88
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-error.gif",
+          "png": "christmas/618/clawd-error.png",
+          "gifBytes": 124960,
+          "pngBytes": 4216,
+          "fill": 0.87
+        }
+      }
+    },
+    {
+      "id": "walking",
+      "label": "走路",
+      "description": "侧身一步一步走，脚底的地在滚——「在路上」「这就来」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 53,
+        "top": 122,
+        "side": 195
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-walking.gif",
+          "png": "christmas/300/clawd-walking.png",
+          "gifBytes": 83722,
+          "pngBytes": 1393,
+          "fill": 0.61
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-walking.gif",
+          "png": "christmas/408/clawd-walking.png",
+          "gifBytes": 160692,
+          "pngBytes": 2325,
+          "fill": 0.9
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-walking.gif",
+          "png": "christmas/618/clawd-walking.png",
+          "gifBytes": 251189,
+          "pngBytes": 4218,
+          "fill": 0.89
+        }
+      }
+    },
+    {
+      "id": "listening",
+      "label": "听音乐",
+      "description": "低着头听，身边飘音符——「在听歌」「这首好听」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 0,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 58,
+        "top": 111,
+        "side": 208
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-listening.gif",
+          "png": "christmas/300/clawd-listening.png",
+          "gifBytes": 95637,
+          "pngBytes": 1404,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-listening.gif",
+          "png": "christmas/408/clawd-listening.png",
+          "gifBytes": 105623,
+          "pngBytes": 1710,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-listening.gif",
+          "png": "christmas/618/clawd-listening.png",
+          "gifBytes": 209019,
+          "pngBytes": 3333,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "strolling",
+      "label": "慢悠悠走",
+      "description": "慢慢晃着走——「散步」「不急，慢慢来」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 55,
+        "top": 125,
+        "side": 191
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-strolling.gif",
+          "png": "christmas/300/clawd-strolling.png",
+          "gifBytes": 83554,
+          "pngBytes": 1098,
+          "fill": 0.6
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-strolling.gif",
+          "png": "christmas/408/clawd-strolling.png",
+          "gifBytes": 161901,
+          "pngBytes": 2056,
+          "fill": 0.88
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-strolling.gif",
+          "png": "christmas/618/clawd-strolling.png",
+          "gifBytes": 254474,
+          "pngBytes": 3952,
+          "fill": 0.87
+        }
+      }
+    },
+    {
+      "id": "running",
+      "label": "小跑",
+      "description": "小跑着赶——「马上到」「来了来了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 49,
+        "top": 114,
+        "side": 203
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-running.gif",
+          "png": "christmas/300/clawd-running.png",
+          "gifBytes": 83170,
+          "pngBytes": 1237,
+          "fill": 0.64
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-running.gif",
+          "png": "christmas/408/clawd-running.png",
+          "gifBytes": 158921,
+          "pngBytes": 2178,
+          "fill": 0.94
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-running.gif",
+          "png": "christmas/618/clawd-running.png",
+          "gifBytes": 248475,
+          "pngBytes": 4057,
+          "fill": 0.93
+        }
+      }
+    },
+    {
+      "id": "sprinting",
+      "label": "冲刺",
+      "description": "身子前倾带着速度线冲——「冲！」「火速赶到」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 47,
+        "top": 112,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-sprinting.gif",
+          "png": "christmas/300/clawd-sprinting.png",
+          "gifBytes": 85634,
+          "pngBytes": 1329,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-sprinting.gif",
+          "png": "christmas/408/clawd-sprinting.png",
+          "gifBytes": 95293,
+          "pngBytes": 1630,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-sprinting.gif",
+          "png": "christmas/618/clawd-sprinting.png",
+          "gifBytes": 185261,
+          "pngBytes": 3158,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "hopping",
+      "label": "轻轻蹦",
+      "description": "原地轻轻蹦几下——「嘿嘿」「心情好」",
+      "outfit": "christmas",
+      "stickerFrame": 7,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 7,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 59,
+        "top": 115,
+        "side": 182
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-hopping.gif",
+          "png": "christmas/300/clawd-hopping.png",
+          "gifBytes": 71853,
+          "pngBytes": 1147,
+          "fill": 0.57
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-hopping.gif",
+          "png": "christmas/408/clawd-hopping.png",
+          "gifBytes": 134595,
+          "pngBytes": 2106,
+          "fill": 0.83
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-hopping.gif",
+          "png": "christmas/618/clawd-hopping.png",
+          "gifBytes": 210474,
+          "pngBytes": 3989,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "jumping",
+      "label": "蓄力高跳",
+      "description": "蹲下蓄力、一跳老高——「好兴奋」「起飞」",
+      "outfit": "christmas",
+      "stickerFrame": 23,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 23,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 52,
+        "top": 84,
+        "side": 196
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-jumping.gif",
+          "png": "christmas/300/clawd-jumping.png",
+          "gifBytes": 53733,
+          "pngBytes": 1151,
+          "fill": 0.61
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-jumping.gif",
+          "png": "christmas/408/clawd-jumping.png",
+          "gifBytes": 99814,
+          "pngBytes": 2106,
+          "fill": 0.9
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-jumping.gif",
+          "png": "christmas/618/clawd-jumping.png",
+          "gifBytes": 155214,
+          "pngBytes": 4044,
+          "fill": 0.89
+        }
+      }
+    },
+    {
+      "id": "leaping",
+      "label": "向前跃",
+      "description": "往前一跃——「扑过来啦」「出发」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 52,
+        "top": 94,
+        "side": 209
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-leaping.gif",
+          "png": "christmas/300/clawd-leaping.png",
+          "gifBytes": 82561,
+          "pngBytes": 1102,
+          "fill": 0.66
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-leaping.gif",
+          "png": "christmas/408/clawd-leaping.png",
+          "gifBytes": 92184,
+          "pngBytes": 1407,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-leaping.gif",
+          "png": "christmas/618/clawd-leaping.png",
+          "gifBytes": 178954,
+          "pngBytes": 2979,
+          "fill": 0.64
+        }
+      }
+    },
+    {
+      "id": "front-running",
+      "label": "正面小跑",
+      "description": "正对着你跑过来——「我来接你」「朝你跑过去」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 61,
+        "top": 125,
+        "side": 179
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-front-running.gif",
+          "png": "christmas/300/clawd-front-running.png",
+          "gifBytes": 80550,
+          "pngBytes": 1097,
+          "fill": 0.56
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-front-running.gif",
+          "png": "christmas/408/clawd-front-running.png",
+          "gifBytes": 153362,
+          "pngBytes": 2051,
+          "fill": 0.82
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-front-running.gif",
+          "png": "christmas/618/clawd-front-running.png",
+          "gifBytes": 240008,
+          "pngBytes": 3948,
+          "fill": 0.81
+        }
+      }
+    },
+    {
+      "id": "greeting",
+      "label": "扶帽致意",
+      "description": "抬手扶一下帽檐致意——「你好」「早安」「辛苦了」",
+      "outfit": "christmas",
+      "stickerFrame": 15,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 15,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 59,
+        "top": 125,
+        "side": 179
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-greeting.gif",
+          "png": "christmas/300/clawd-greeting.png",
+          "gifBytes": 56416,
+          "pngBytes": 1327,
+          "fill": 0.56
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-greeting.gif",
+          "png": "christmas/408/clawd-greeting.png",
+          "gifBytes": 105021,
+          "pngBytes": 2306,
+          "fill": 0.82
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-greeting.gif",
+          "png": "christmas/618/clawd-greeting.png",
+          "gifBytes": 163342,
+          "pngBytes": 4246,
+          "fill": 0.81
+        }
+      }
+    },
+    {
+      "id": "delighted",
+      "label": "爱心小跳",
+      "description": "蹦起来冒一颗心——「好开心」「喜欢」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 51,
+        "top": 92,
+        "side": 216
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-delighted.gif",
+          "png": "christmas/300/clawd-delighted.png",
+          "gifBytes": 68173,
+          "pngBytes": 1171,
+          "fill": 0.68
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-delighted.gif",
+          "png": "christmas/408/clawd-delighted.png",
+          "gifBytes": 76386,
+          "pngBytes": 1473,
+          "fill": 0.5
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-delighted.gif",
+          "png": "christmas/618/clawd-delighted.png",
+          "gifBytes": 146221,
+          "pngBytes": 3128,
+          "fill": 0.66
+        }
+      }
+    },
+    {
+      "id": "hugged",
+      "label": "被抱起来",
+      "description": "被抱离地面晃着，脚乱踢、帽子挤歪、仰脸看——「被你抱住了」「抱着呢」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 57,
+        "top": 110,
+        "side": 186
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-hugged.gif",
+          "png": "christmas/300/clawd-hugged.png",
+          "gifBytes": 68517,
+          "pngBytes": 1177,
+          "fill": 0.58
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-hugged.gif",
+          "png": "christmas/408/clawd-hugged.png",
+          "gifBytes": 127068,
+          "pngBytes": 2113,
+          "fill": 0.85
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-hugged.gif",
+          "png": "christmas/618/clawd-hugged.png",
+          "gifBytes": 198059,
+          "pngBytes": 3940,
+          "fill": 0.84
+        }
+      }
+    },
+    {
+      "id": "fishing",
+      "label": "陪钓",
+      "description": "侧身拿着竿，浮子一沉提起一条小鱼——「陪你钓鱼」「慢慢等」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 0,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 95,
+        "side": 231
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-fishing.gif",
+          "png": "christmas/300/clawd-fishing.png",
+          "gifBytes": 63628,
+          "pngBytes": 1480,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-fishing.gif",
+          "png": "christmas/408/clawd-fishing.png",
+          "gifBytes": 71351,
+          "pngBytes": 1781,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-fishing.gif",
+          "png": "christmas/618/clawd-fishing.png",
+          "gifBytes": 135747,
+          "pngBytes": 3442,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "writing",
+      "label": "写信",
+      "description": "执笔一划一划写满两行、塞进包里——「在给你写信」「写好了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 79,
+        "top": 145,
+        "side": 151
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-writing.gif",
+          "png": "christmas/300/clawd-writing.png",
+          "gifBytes": 13284,
+          "pngBytes": 1173,
+          "fill": 0.46
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-writing.gif",
+          "png": "christmas/408/clawd-writing.png",
+          "gifBytes": 22032,
+          "pngBytes": 2103,
+          "fill": 0.68
+        },
+        "618": {
+          "scale": 4,
+          "gif": "christmas/618/clawd-writing.gif",
+          "png": "christmas/618/clawd-writing.png",
+          "gifBytes": 41221,
+          "pngBytes": 5014,
+          "fill": 0.9
+        }
+      }
+    },
+    {
+      "id": "yawning",
+      "label": "打哈欠",
+      "description": "伸个腰捂嘴打哈欠、困得点头——「好困」「该睡了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 46,
+        "top": 117,
+        "side": 190
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-yawning.gif",
+          "png": "christmas/300/clawd-yawning.png",
+          "gifBytes": 44405,
+          "pngBytes": 1198,
+          "fill": 0.59
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-yawning.gif",
+          "png": "christmas/408/clawd-yawning.png",
+          "gifBytes": 79831,
+          "pngBytes": 2142,
+          "fill": 0.87
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-yawning.gif",
+          "png": "christmas/618/clawd-yawning.png",
+          "gifBytes": 123710,
+          "pngBytes": 4070,
+          "fill": 0.86
+        }
+      }
+    },
+    {
+      "id": "dice",
+      "label": "掷骰",
+      "description": "摇一摇甩出两颗骰子——「掷一把」「看运气」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 63,
+        "top": 96,
+        "side": 241
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-dice.gif",
+          "png": "christmas/300/clawd-dice.png",
+          "gifBytes": 52357,
+          "pngBytes": 1153,
+          "fill": 0.76
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-dice.gif",
+          "png": "christmas/408/clawd-dice.png",
+          "gifBytes": 58636,
+          "pngBytes": 1454,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-dice.gif",
+          "png": "christmas/618/clawd-dice.png",
+          "gifBytes": 111139,
+          "pngBytes": 3018,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "reading",
+      "label": "读信",
+      "description": "捧着信一行行读，读到落款的心蹦起来捧到胸口——「收到你的信了」「在看」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 79,
+        "top": 128,
+        "side": 180
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-reading.gif",
+          "png": "christmas/300/clawd-reading.png",
+          "gifBytes": 28516,
+          "pngBytes": 1085,
+          "fill": 0.56
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-reading.gif",
+          "png": "christmas/408/clawd-reading.png",
+          "gifBytes": 50629,
+          "pngBytes": 2080,
+          "fill": 0.82
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-reading.gif",
+          "png": "christmas/618/clawd-reading.png",
+          "gifBytes": 77847,
+          "pngBytes": 3995,
+          "fill": 0.82
+        }
+      }
+    },
+    {
+      "id": "stargazing",
+      "label": "看星星",
+      "description": "仰头举望远镜看星星，流星划过闭眼许愿——「夜深了」「许个愿」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 0,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 61,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-stargazing.gif",
+          "png": "christmas/300/clawd-stargazing.png",
+          "gifBytes": 64580,
+          "pngBytes": 1412,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-stargazing.gif",
+          "png": "christmas/408/clawd-stargazing.png",
+          "gifBytes": 72351,
+          "pngBytes": 1700,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-stargazing.gif",
+          "png": "christmas/618/clawd-stargazing.png",
+          "gifBytes": 137378,
+          "pngBytes": 3386,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "phone",
+      "label": "打电话",
+      "description": "举着老式听筒听、凑到话筒说——「在电话里」「我在听」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 64,
+        "top": 117,
+        "side": 202
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-phone.gif",
+          "png": "christmas/300/clawd-phone.png",
+          "gifBytes": 47973,
+          "pngBytes": 1178,
+          "fill": 0.63
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-phone.gif",
+          "png": "christmas/408/clawd-phone.png",
+          "gifBytes": 87608,
+          "pngBytes": 2201,
+          "fill": 0.93
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-phone.gif",
+          "png": "christmas/618/clawd-phone.png",
+          "gifBytes": 138953,
+          "pngBytes": 4224,
+          "fill": 0.92
+        }
+      }
+    },
+    {
+      "id": "painting",
+      "label": "画画",
+      "description": "对着画架一笔一笔画出一颗心——「画给你」「在画画」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 39,
+        "top": 68,
+        "side": 265
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-painting.gif",
+          "png": "christmas/300/clawd-painting.png",
+          "gifBytes": 68742,
+          "pngBytes": 1372,
+          "fill": 0.84
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-painting.gif",
+          "png": "christmas/408/clawd-painting.png",
+          "gifBytes": 75845,
+          "pngBytes": 1686,
+          "fill": 0.62
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-painting.gif",
+          "png": "christmas/618/clawd-painting.png",
+          "gifBytes": 147553,
+          "pngBytes": 3558,
+          "fill": 0.82
+        }
+      }
+    },
+    {
+      "id": "dizzy",
+      "label": "晕乎乎",
+      "description": "身子晃、三颗金星绕帽子转——「晕了」「脑子转不动了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 35,
+        "startsAt": 0,
+        "frameCount": 36,
+        "durationMs": 2400
+      },
+      "box": {
+        "left": 54,
+        "top": 111,
+        "side": 192
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-dizzy.gif",
+          "png": "christmas/300/clawd-dizzy.png",
+          "gifBytes": 64996,
+          "pngBytes": 1161,
+          "fill": 0.6
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-dizzy.gif",
+          "png": "christmas/408/clawd-dizzy.png",
+          "gifBytes": 122880,
+          "pngBytes": 2122,
+          "fill": 0.88
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-dizzy.gif",
+          "png": "christmas/618/clawd-dizzy.png",
+          "gifBytes": 191969,
+          "pngBytes": 4008,
+          "fill": 0.87
+        }
+      }
+    },
+    {
+      "id": "blushing",
+      "label": "害羞脸红",
+      "description": "两颊红红托着腮，偷看一眼又捂回去——「害羞」「亲亲」「mua」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 69,
+        "top": 122,
+        "side": 182
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-blushing.gif",
+          "png": "christmas/300/clawd-blushing.png",
+          "gifBytes": 38853,
+          "pngBytes": 1187,
+          "fill": 0.57
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-blushing.gif",
+          "png": "christmas/408/clawd-blushing.png",
+          "gifBytes": 68955,
+          "pngBytes": 2027,
+          "fill": 0.83
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-blushing.gif",
+          "png": "christmas/618/clawd-blushing.png",
+          "gifBytes": 106214,
+          "pngBytes": 3759,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "teary",
+      "label": "委屈",
+      "description": "低着头戳手指、一滴一滴掉泪——「委屈」「呜呜」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 79,
+        "top": 148,
+        "side": 151
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-teary.gif",
+          "png": "christmas/300/clawd-teary.png",
+          "gifBytes": 23664,
+          "pngBytes": 1115,
+          "fill": 0.46
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-teary.gif",
+          "png": "christmas/408/clawd-teary.png",
+          "gifBytes": 40833,
+          "pngBytes": 1998,
+          "fill": 0.68
+        },
+        "618": {
+          "scale": 4,
+          "gif": "christmas/618/clawd-teary.gif",
+          "png": "christmas/618/clawd-teary.png",
+          "gifBytes": 81409,
+          "pngBytes": 4856,
+          "fill": 0.9
+        }
+      }
+    },
+    {
+      "id": "pouting",
+      "label": "鼓脸",
+      "description": "鼓着腮、抱着手、斜眼哼气——「哼」「吃醋了」「不理你」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 39,
+        "top": 107,
+        "side": 222
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-pouting.gif",
+          "png": "christmas/300/clawd-pouting.png",
+          "gifBytes": 26812,
+          "pngBytes": 1091,
+          "fill": 0.7
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-pouting.gif",
+          "png": "christmas/408/clawd-pouting.png",
+          "gifBytes": 30102,
+          "pngBytes": 1400,
+          "fill": 0.51
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-pouting.gif",
+          "png": "christmas/618/clawd-pouting.png",
+          "gifBytes": 53410,
+          "pngBytes": 2928,
+          "fill": 0.68
+        }
+      }
+    },
+    {
+      "id": "lantern",
+      "label": "提灯",
+      "description": "提一盏小灯站着等——「在等你」「路黑，我给你照着」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 0,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 115,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-lantern.gif",
+          "png": "christmas/300/clawd-lantern.png",
+          "gifBytes": 32671,
+          "pngBytes": 1193,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-lantern.gif",
+          "png": "christmas/408/clawd-lantern.png",
+          "gifBytes": 36366,
+          "pngBytes": 1496,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-lantern.gif",
+          "png": "christmas/618/clawd-lantern.png",
+          "gifBytes": 66425,
+          "pngBytes": 3155,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "pointing",
+      "label": "指路",
+      "description": "伸手往一边指——「那边」「在东边」「看这个」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 64,
+        "top": 120,
+        "side": 202
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-pointing.gif",
+          "png": "christmas/300/clawd-pointing.png",
+          "gifBytes": 22724,
+          "pngBytes": 1103,
+          "fill": 0.63
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-pointing.gif",
+          "png": "christmas/408/clawd-pointing.png",
+          "gifBytes": 38197,
+          "pngBytes": 2058,
+          "fill": 0.93
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-pointing.gif",
+          "png": "christmas/618/clawd-pointing.png",
+          "gifBytes": 57535,
+          "pngBytes": 3949,
+          "fill": 0.92
+        }
+      }
+    },
+    {
+      "id": "waving",
+      "label": "挥手",
+      "description": "手举过帽顶左右挥——「嗨」「我在这儿」「拜拜」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 64,
+        "top": 120,
+        "side": 172
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-waving.gif",
+          "png": "christmas/300/clawd-waving.png",
+          "gifBytes": 40754,
+          "pngBytes": 1152,
+          "fill": 0.53
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-waving.gif",
+          "png": "christmas/408/clawd-waving.png",
+          "gifBytes": 72014,
+          "pngBytes": 2143,
+          "fill": 0.78
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-waving.gif",
+          "png": "christmas/618/clawd-waving.png",
+          "gifBytes": 111176,
+          "pngBytes": 4040,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "umbrella",
+      "label": "打伞",
+      "description": "撑一把红伞，伞外下着雨——「下雨了」「记得带伞」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": -1,
+        "top": -7,
+        "side": 287
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-umbrella.gif",
+          "png": "christmas/300/clawd-umbrella.png",
+          "gifBytes": 129008,
+          "pngBytes": 1744,
+          "fill": 0.92
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-umbrella.gif",
+          "png": "christmas/408/clawd-umbrella.png",
+          "gifBytes": 142935,
+          "pngBytes": 2183,
+          "fill": 0.67
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-umbrella.gif",
+          "png": "christmas/618/clawd-umbrella.png",
+          "gifBytes": 300065,
+          "pngBytes": 4725,
+          "fill": 0.89
+        }
+      }
+    },
+    {
+      "id": "stretching",
+      "label": "伸懒腰",
+      "description": "从睡着坐起来、扣上帽子伸个大懒腰——「早」「醒啦」",
+      "outfit": "christmas",
+      "stickerFrame": 14,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 14,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 52,
+        "top": 87,
+        "side": 235
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-stretching.gif",
+          "png": "christmas/300/clawd-stretching.png",
+          "gifBytes": 46038,
+          "pngBytes": 1187,
+          "fill": 0.74
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-stretching.gif",
+          "png": "christmas/408/clawd-stretching.png",
+          "gifBytes": 52836,
+          "pngBytes": 1502,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-stretching.gif",
+          "png": "christmas/618/clawd-stretching.png",
+          "gifBytes": 96620,
+          "pngBytes": 3116,
+          "fill": 0.72
+        }
+      }
+    },
+    {
+      "id": "confused",
+      "label": "歪头疑惑",
+      "description": "歪着头挠帽檐、顶出一个问号——「啊？」「没看懂」「想不起来了」",
+      "outfit": "christmas",
+      "stickerFrame": 24,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 24,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 62,
+        "top": 75,
+        "side": 234
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-confused.gif",
+          "png": "christmas/300/clawd-confused.png",
+          "gifBytes": 51122,
+          "pngBytes": 1265,
+          "fill": 0.74
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-confused.gif",
+          "png": "christmas/408/clawd-confused.png",
+          "gifBytes": 58326,
+          "pngBytes": 1577,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-confused.gif",
+          "png": "christmas/618/clawd-confused.png",
+          "gifBytes": 107702,
+          "pngBytes": 3333,
+          "fill": 0.72
+        }
+      }
+    },
+    {
+      "id": "heart-gift",
+      "label": "捧心比心",
+      "description": "双手捧一颗大红心往上送，闭眼笑、脸红——「爱你」「送你」「谢谢你」",
+      "outfit": "christmas",
+      "stickerFrame": 18,
+      "stillInLoop": false,
+      "loop": {
+        "segment": "sticker",
+        "from": 0,
+        "to": 8,
+        "startsAt": 0,
+        "frameCount": 9,
+        "durationMs": 600
+      },
+      "box": {
+        "left": 34,
+        "top": 81,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-heart-gift.gif",
+          "png": "christmas/300/clawd-heart-gift.png",
+          "gifBytes": 17329,
+          "pngBytes": 1396,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-heart-gift.gif",
+          "png": "christmas/408/clawd-heart-gift.png",
+          "gifBytes": 19242,
+          "pngBytes": 1705,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-heart-gift.gif",
+          "png": "christmas/618/clawd-heart-gift.png",
+          "gifBytes": 37629,
+          "pngBytes": 3606,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "hug-please",
+      "label": "求抱抱",
+      "description": "两只手贴着身子举起来一张一合地够，踮着脚、眼睛亮亮地往上看——「抱抱」「要抱」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 0,
+        "to": 6,
+        "startsAt": 0,
+        "frameCount": 7,
+        "durationMs": 470
+      },
+      "box": {
+        "left": 60,
+        "top": 126,
+        "side": 180
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-hug-please.gif",
+          "png": "christmas/300/clawd-hug-please.png",
+          "gifBytes": 6915,
+          "pngBytes": 1241,
+          "fill": 0.56
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-hug-please.gif",
+          "png": "christmas/408/clawd-hug-please.png",
+          "gifBytes": 12359,
+          "pngBytes": 2241,
+          "fill": 0.82
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-hug-please.gif",
+          "png": "christmas/618/clawd-hug-please.png",
+          "gifBytes": 19018,
+          "pngBytes": 4143,
+          "fill": 0.82
+        }
+      }
+    },
+    {
+      "id": "laughing",
+      "label": "大笑",
+      "description": "眯着眼捂肚子抖、蹦到帽子飞、笑瘫了捶地——「哈哈哈」「笑死」",
+      "outfit": "christmas",
+      "stickerFrame": 19,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 19,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 24,
+        "top": 75,
+        "side": 252
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-laughing.gif",
+          "png": "christmas/300/clawd-laughing.png",
+          "gifBytes": 65469,
+          "pngBytes": 1239,
+          "fill": 0.8
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-laughing.gif",
+          "png": "christmas/408/clawd-laughing.png",
+          "gifBytes": 73983,
+          "pngBytes": 1557,
+          "fill": 0.59
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-laughing.gif",
+          "png": "christmas/618/clawd-laughing.png",
+          "gifBytes": 140193,
+          "pngBytes": 3324,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "sign-no",
+      "label": "举❌牌",
+      "description": "死鱼眼撇开、举着红叉牌左右摇——「不行」「才不要」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 64,
+        "top": 81,
+        "side": 222
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-sign-no.gif",
+          "png": "christmas/300/clawd-sign-no.png",
+          "gifBytes": 30659,
+          "pngBytes": 1250,
+          "fill": 0.7
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-sign-no.gif",
+          "png": "christmas/408/clawd-sign-no.png",
+          "gifBytes": 34339,
+          "pngBytes": 1580,
+          "fill": 0.51
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-sign-no.gif",
+          "png": "christmas/618/clawd-sign-no.png",
+          "gifBytes": 62000,
+          "pngBytes": 3336,
+          "fill": 0.68
+        }
+      }
+    },
+    {
+      "id": "sign-yes",
+      "label": "举✅牌",
+      "description": "举着绿勾牌、眨一只眼冒颗星——「好」「收到」「可以」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 52,
+        "top": 70,
+        "side": 229
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-sign-yes.gif",
+          "png": "christmas/300/clawd-sign-yes.png",
+          "gifBytes": 58861,
+          "pngBytes": 1388,
+          "fill": 0.72
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-sign-yes.gif",
+          "png": "christmas/408/clawd-sign-yes.png",
+          "gifBytes": 65520,
+          "pngBytes": 1690,
+          "fill": 0.53
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-sign-yes.gif",
+          "png": "christmas/618/clawd-sign-yes.png",
+          "gifBytes": 124959,
+          "pngBytes": 3574,
+          "fill": 0.7
+        }
+      }
+    },
+    {
+      "id": "surprised",
+      "label": "震惊愣住",
+      "description": "脚钉在地上、帽子自己弹起来、金线迸开——「啊？！」「真的假的」「吓我一跳」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 0,
+        "to": 14,
+        "startsAt": 0,
+        "frameCount": 15,
+        "durationMs": 1000
+      },
+      "box": {
+        "left": 29,
+        "top": 67,
+        "side": 247
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-surprised.gif",
+          "png": "christmas/300/clawd-surprised.png",
+          "gifBytes": 8860,
+          "pngBytes": 1399,
+          "fill": 0.78
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-surprised.gif",
+          "png": "christmas/408/clawd-surprised.png",
+          "gifBytes": 9870,
+          "pngBytes": 1723,
+          "fill": 0.58
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-surprised.gif",
+          "png": "christmas/618/clawd-surprised.png",
+          "gifBytes": 17583,
+          "pngBytes": 3487,
+          "fill": 0.76
+        }
+      }
+    },
+    {
+      "id": "sweating",
+      "label": "尴尬流汗",
+      "description": "帽檐挂着大汗珠、扭开脸挠腮干笑——「^^;」「被抓到了」「对不起嘛」",
+      "outfit": "christmas",
+      "stickerFrame": 27,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 27,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 130,
+        "side": 181
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-sweating.gif",
+          "png": "christmas/300/clawd-sweating.png",
+          "gifBytes": 48445,
+          "pngBytes": 1318,
+          "fill": 0.56
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-sweating.gif",
+          "png": "christmas/408/clawd-sweating.png",
+          "gifBytes": 87804,
+          "pngBytes": 2214,
+          "fill": 0.83
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-sweating.gif",
+          "png": "christmas/618/clawd-sweating.png",
+          "gifBytes": 135927,
+          "pngBytes": 4126,
+          "fill": 0.82
+        }
+      }
+    },
+    {
+      "id": "bass-playing",
+      "label": "拨低音提琴",
+      "description": "抱着一把比他还高的低音提琴拨弦，拨一下身子一沉——「咚」「来点低音」",
+      "outfit": "christmas",
+      "stickerFrame": 4,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 4,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": -1,
+        "top": 75,
+        "side": 226
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-bass-playing.gif",
+          "png": "christmas/300/clawd-bass-playing.png",
+          "gifBytes": 80247,
+          "pngBytes": 1343,
+          "fill": 0.71
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-bass-playing.gif",
+          "png": "christmas/408/clawd-bass-playing.png",
+          "gifBytes": 89455,
+          "pngBytes": 1651,
+          "fill": 0.52
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-bass-playing.gif",
+          "png": "christmas/618/clawd-bass-playing.png",
+          "gifBytes": 172883,
+          "pngBytes": 3513,
+          "fill": 0.69
+        }
+      }
+    },
+    {
+      "id": "bow",
+      "label": "谢幕鞠躬",
+      "description": "两只手一张「当当」，然后右手按着胸口深深鞠一躬——「谢谢」「谢幕」「献丑了」",
+      "outfit": "christmas",
+      "stickerFrame": 9,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 9,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 34,
+        "top": 100,
+        "side": 237
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-bow.gif",
+          "png": "christmas/300/clawd-bow.png",
+          "gifBytes": 38805,
+          "pngBytes": 1054,
+          "fill": 0.75
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-bow.gif",
+          "png": "christmas/408/clawd-bow.png",
+          "gifBytes": 43987,
+          "pngBytes": 1360,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-bow.gif",
+          "png": "christmas/618/clawd-bow.png",
+          "gifBytes": 80332,
+          "pngBytes": 2829,
+          "fill": 0.73
+        }
+      }
+    },
+    {
+      "id": "composing",
+      "label": "伏案写谱",
+      "description": "伏在书桌前拿羽毛笔往五线谱上写音，抬头想一下冒出一颗音符——「在写曲子」「想到了」",
+      "outfit": "christmas",
+      "stickerFrame": 15,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 15,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 74,
+        "top": 103,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-composing.gif",
+          "png": "christmas/300/clawd-composing.png",
+          "gifBytes": 28332,
+          "pngBytes": 1308,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-composing.gif",
+          "png": "christmas/408/clawd-composing.png",
+          "gifBytes": 31396,
+          "pngBytes": 1626,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-composing.gif",
+          "png": "christmas/618/clawd-composing.png",
+          "gifBytes": 56681,
+          "pngBytes": 3487,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "conducting",
+      "label": "指挥",
+      "description": "站在小指挥台上举着指挥棒打拍子，棒尖拖一串金点——「预备——起」「听我的」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 90,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-conducting.gif",
+          "png": "christmas/300/clawd-conducting.png",
+          "gifBytes": 88815,
+          "pngBytes": 1233,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-conducting.gif",
+          "png": "christmas/408/clawd-conducting.png",
+          "gifBytes": 98291,
+          "pngBytes": 1529,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-conducting.gif",
+          "png": "christmas/618/clawd-conducting.png",
+          "gifBytes": 191347,
+          "pngBytes": 3244,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "drums-playing",
+      "label": "打鼓",
+      "description": "左边小鼓右边小镲，两根鼓棒举高砸下去、镲一闪——「咚咚锵」「燃起来了」",
+      "outfit": "christmas",
+      "stickerFrame": 22,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 22,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 82,
+        "side": 267
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-drums-playing.gif",
+          "png": "christmas/300/clawd-drums-playing.png",
+          "gifBytes": 69763,
+          "pngBytes": 1254,
+          "fill": 0.85
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-drums-playing.gif",
+          "png": "christmas/408/clawd-drums-playing.png",
+          "gifBytes": 77997,
+          "pngBytes": 1569,
+          "fill": 0.63
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-drums-playing.gif",
+          "png": "christmas/618/clawd-drums-playing.png",
+          "gifBytes": 149753,
+          "pngBytes": 3346,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "listening-sway",
+      "label": "坐着听",
+      "description": "坐在小琴凳上半眯着眼左右慢慢摇，身边飘音符——「在听」「好听」「陪你听歌」",
+      "outfit": "christmas",
+      "stickerFrame": 12,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 12,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 24,
+        "top": 92,
+        "side": 252
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-listening-sway.gif",
+          "png": "christmas/300/clawd-listening-sway.png",
+          "gifBytes": 67667,
+          "pngBytes": 1193,
+          "fill": 0.8
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-listening-sway.gif",
+          "png": "christmas/408/clawd-listening-sway.png",
+          "gifBytes": 76579,
+          "pngBytes": 1489,
+          "fill": 0.59
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-listening-sway.gif",
+          "png": "christmas/618/clawd-listening-sway.png",
+          "gifBytes": 144370,
+          "pngBytes": 3063,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "piano-playing",
+      "label": "弹琴",
+      "description": "坐在小琴凳上弹一排小琴键，帽子跟着拍子点，使劲的时候两只手举高砸下去——「在弹琴」「这首给你」",
+      "outfit": "christmas",
+      "stickerFrame": 21,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 21,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 92,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-piano-playing.gif",
+          "png": "christmas/300/clawd-piano-playing.png",
+          "gifBytes": 66223,
+          "pngBytes": 1193,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-piano-playing.gif",
+          "png": "christmas/408/clawd-piano-playing.png",
+          "gifBytes": 74554,
+          "pngBytes": 1492,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-piano-playing.gif",
+          "png": "christmas/618/clawd-piano-playing.png",
+          "gifBytes": 145053,
+          "pngBytes": 3359,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "strings-playing",
+      "label": "拉小提琴",
+      "description": "抵着一把小提琴、右手拉着长弓，半眯着眼拉得入神——「在拉琴」「给你拉一首」",
+      "outfit": "christmas",
+      "stickerFrame": 6,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 6,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 4,
+        "top": 98,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-strings-playing.gif",
+          "png": "christmas/300/clawd-strings-playing.png",
+          "gifBytes": 76556,
+          "pngBytes": 1272,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-strings-playing.gif",
+          "png": "christmas/408/clawd-strings-playing.png",
+          "gifBytes": 85329,
+          "pngBytes": 1577,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-strings-playing.gif",
+          "png": "christmas/618/clawd-strings-playing.png",
+          "gifBytes": 164576,
+          "pngBytes": 3259,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "bell",
+      "label": "摇铃铛",
+      "description": "右手提着小金铃一抖一收地摇，铃舌甩到哪边哪边冒音符，最后高高举起叮一下——「叮叮当」「圣诞快乐」",
+      "outfit": "christmas",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 67,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-bell.gif",
+          "png": "christmas/300/clawd-bell.png",
+          "gifBytes": 76298,
+          "pngBytes": 1272,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-bell.gif",
+          "png": "christmas/408/clawd-bell.png",
+          "gifBytes": 85558,
+          "pngBytes": 1588,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-bell.gif",
+          "png": "christmas/618/clawd-bell.png",
+          "gifBytes": 163485,
+          "pngBytes": 3324,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "mail",
+      "label": "送信",
+      "description": "掀开包盖抽出一封火漆信，举过头顶亮一颗星，再捧到身前往前一递——「有你的信」「给你」",
+      "outfit": "christmas",
+      "stickerFrame": 18,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 18,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 63,
+        "top": 89,
+        "side": 190
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-mail.gif",
+          "png": "christmas/300/clawd-mail.png",
+          "gifBytes": 70798,
+          "pngBytes": 1227,
+          "fill": 0.59
+        },
+        "408": {
+          "scale": 2,
+          "gif": "christmas/408/clawd-mail.gif",
+          "png": "christmas/408/clawd-mail.png",
+          "gifBytes": 124844,
+          "pngBytes": 2332,
+          "fill": 0.87
+        },
+        "618": {
+          "scale": 3,
+          "gif": "christmas/618/clawd-mail.gif",
+          "png": "christmas/618/clawd-mail.png",
+          "gifBytes": 191974,
+          "pngBytes": 4442,
+          "fill": 0.86
+        }
+      }
+    },
+    {
+      "id": "present",
+      "label": "送礼物",
+      "description": "把系着金蝴蝶结的红礼物盒托过头顶晃两下，转个身捧过去、眯着眼笑——「送你」「圣诞礼物」「节日快乐」",
+      "outfit": "christmas",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 70,
+        "side": 227
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-present.gif",
+          "png": "christmas/300/clawd-present.png",
+          "gifBytes": 61087,
+          "pngBytes": 1193,
+          "fill": 0.72
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-present.gif",
+          "png": "christmas/408/clawd-present.png",
+          "gifBytes": 68210,
+          "pngBytes": 1508,
+          "fill": 0.53
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-present.gif",
+          "png": "christmas/618/clawd-present.png",
+          "gifBytes": 129480,
+          "pngBytes": 3206,
+          "fill": 0.7
+        }
+      }
+    },
+    {
+      "id": "skating",
+      "label": "溜冰",
+      "description": "穿着冰刀一左一右地蹬，转两圈差点摔、一扑稳住——「去溜冰啦」「滑起来」「差点摔了」",
+      "outfit": "christmas",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 0,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 29,
+        "top": 95,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-skating.gif",
+          "png": "christmas/300/clawd-skating.png",
+          "gifBytes": 161568,
+          "pngBytes": 1314,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-skating.gif",
+          "png": "christmas/408/clawd-skating.png",
+          "gifBytes": 179269,
+          "pngBytes": 1628,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-skating.gif",
+          "png": "christmas/618/clawd-skating.png",
+          "gifBytes": 349339,
+          "pngBytes": 3481,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "snowboard",
+      "label": "滑雪板",
+      "description": "踩着滑雪板蹬起来、板底炸开两团雪，半空往后翻一整圈——「冲呀」「下雪啦」「玩疯了」",
+      "outfit": "christmas",
+      "stickerFrame": 11,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 11,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 4,
+        "top": 35,
+        "side": 292
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-snowboard.gif",
+          "png": "christmas/300/clawd-snowboard.png",
+          "gifBytes": 118520,
+          "pngBytes": 1412,
+          "fill": 0.93
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-snowboard.gif",
+          "png": "christmas/408/clawd-snowboard.png",
+          "gifBytes": 128985,
+          "pngBytes": 1736,
+          "fill": 0.69
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-snowboard.gif",
+          "png": "christmas/618/clawd-snowboard.png",
+          "gifBytes": 262507,
+          "pngBytes": 3682,
+          "fill": 0.91
+        }
+      }
+    },
+    {
+      "id": "snowman",
+      "label": "堆雪人",
+      "description": "光着脑袋眯眼笑，两只手在他和雪人中间「啪、啪」地拍，雪人戴着他的帽子——「堆好啦」「下雪啦」「圣诞快乐」",
+      "outfit": "christmas",
+      "stickerFrame": 63,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 62,
+        "to": 66,
+        "startsAt": 63,
+        "frameCount": 5,
+        "durationMs": 340
+      },
+      "box": {
+        "left": 19,
+        "top": 82,
+        "side": 282
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "christmas/300/clawd-snowman.gif",
+          "png": "christmas/300/clawd-snowman.png",
+          "gifBytes": 10104,
+          "pngBytes": 1441,
+          "fill": 0.9
+        },
+        "408": {
+          "scale": 1,
+          "gif": "christmas/408/clawd-snowman.gif",
+          "png": "christmas/408/clawd-snowman.png",
+          "gifBytes": 10996,
+          "pngBytes": 1774,
+          "fill": 0.66
+        },
+        "618": {
+          "scale": 2,
+          "gif": "christmas/618/clawd-snowman.gif",
+          "png": "christmas/618/clawd-snowman.png",
+          "gifBytes": 22031,
+          "pngBytes": 3769,
+          "fill": 0.87
+        }
+      }
+    },
+    {
       "id": "idle",
       "label": "待机",
       "description": "站着眨眨眼，帽子跟着一口气起落——什么都不用说，「我在」",
@@ -9042,6 +13930,664 @@
           "png": "nightcap/618/clawd-sweating.png",
           "gifBytes": 97127,
           "pngBytes": 3841,
+          "fill": 0.87
+        }
+      }
+    },
+    {
+      "id": "bass-playing",
+      "label": "拨低音提琴",
+      "description": "抱着一把比他还高的低音提琴拨弦，拨一下身子一沉——「咚」「来点低音」",
+      "outfit": "nightcap",
+      "stickerFrame": 4,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 4,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": -1,
+        "top": 72,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-bass-playing.gif",
+          "png": "nightcap/300/clawd-bass-playing.png",
+          "gifBytes": 69037,
+          "pngBytes": 1181,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-bass-playing.gif",
+          "png": "nightcap/408/clawd-bass-playing.png",
+          "gifBytes": 78191,
+          "pngBytes": 1488,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-bass-playing.gif",
+          "png": "nightcap/618/clawd-bass-playing.png",
+          "gifBytes": 150883,
+          "pngBytes": 3297,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "bow",
+      "label": "谢幕鞠躬",
+      "description": "两只手一张「当当」，然后右手按着胸口深深鞠一躬——「谢谢」「谢幕」「献丑了」",
+      "outfit": "nightcap",
+      "stickerFrame": 9,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 9,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 34,
+        "top": 100,
+        "side": 237
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-bow.gif",
+          "png": "nightcap/300/clawd-bow.png",
+          "gifBytes": 29113,
+          "pngBytes": 878,
+          "fill": 0.75
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-bow.gif",
+          "png": "nightcap/408/clawd-bow.png",
+          "gifBytes": 34262,
+          "pngBytes": 1183,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-bow.gif",
+          "png": "nightcap/618/clawd-bow.png",
+          "gifBytes": 63084,
+          "pngBytes": 2604,
+          "fill": 0.73
+        }
+      }
+    },
+    {
+      "id": "composing",
+      "label": "伏案写谱",
+      "description": "伏在书桌前拿羽毛笔往五线谱上写音，抬头想一下冒出一颗音符——「在写曲子」「想到了」",
+      "outfit": "nightcap",
+      "stickerFrame": 15,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 15,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 74,
+        "top": 103,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-composing.gif",
+          "png": "nightcap/300/clawd-composing.png",
+          "gifBytes": 23833,
+          "pngBytes": 1157,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-composing.gif",
+          "png": "nightcap/408/clawd-composing.png",
+          "gifBytes": 26902,
+          "pngBytes": 1470,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-composing.gif",
+          "png": "nightcap/618/clawd-composing.png",
+          "gifBytes": 49587,
+          "pngBytes": 3304,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "conducting",
+      "label": "指挥",
+      "description": "站在小指挥台上举着指挥棒打拍子，棒尖拖一串金点——「预备——起」「听我的」",
+      "outfit": "nightcap",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 90,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-conducting.gif",
+          "png": "nightcap/300/clawd-conducting.png",
+          "gifBytes": 73965,
+          "pngBytes": 1055,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-conducting.gif",
+          "png": "nightcap/408/clawd-conducting.png",
+          "gifBytes": 83402,
+          "pngBytes": 1360,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-conducting.gif",
+          "png": "nightcap/618/clawd-conducting.png",
+          "gifBytes": 162113,
+          "pngBytes": 3028,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "drums-playing",
+      "label": "打鼓",
+      "description": "左边小鼓右边小镲，两根鼓棒举高砸下去、镲一闪——「咚咚锵」「燃起来了」",
+      "outfit": "nightcap",
+      "stickerFrame": 22,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 22,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 82,
+        "side": 267
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-drums-playing.gif",
+          "png": "nightcap/300/clawd-drums-playing.png",
+          "gifBytes": 58684,
+          "pngBytes": 1085,
+          "fill": 0.85
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-drums-playing.gif",
+          "png": "nightcap/408/clawd-drums-playing.png",
+          "gifBytes": 66908,
+          "pngBytes": 1397,
+          "fill": 0.63
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-drums-playing.gif",
+          "png": "nightcap/618/clawd-drums-playing.png",
+          "gifBytes": 128452,
+          "pngBytes": 3124,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "listening-sway",
+      "label": "坐着听",
+      "description": "坐在小琴凳上半眯着眼左右慢慢摇，身边飘音符——「在听」「好听」「陪你听歌」",
+      "outfit": "nightcap",
+      "stickerFrame": 12,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 12,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 24,
+        "top": 92,
+        "side": 252
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-listening-sway.gif",
+          "png": "nightcap/300/clawd-listening-sway.png",
+          "gifBytes": 56595,
+          "pngBytes": 1006,
+          "fill": 0.8
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-listening-sway.gif",
+          "png": "nightcap/408/clawd-listening-sway.png",
+          "gifBytes": 65492,
+          "pngBytes": 1305,
+          "fill": 0.59
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-listening-sway.gif",
+          "png": "nightcap/618/clawd-listening-sway.png",
+          "gifBytes": 123324,
+          "pngBytes": 2851,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "piano-playing",
+      "label": "弹琴",
+      "description": "坐在小琴凳上弹一排小琴键，帽子跟着拍子点，使劲的时候两只手举高砸下去——「在弹琴」「这首给你」",
+      "outfit": "nightcap",
+      "stickerFrame": 21,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 21,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 92,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-piano-playing.gif",
+          "png": "nightcap/300/clawd-piano-playing.png",
+          "gifBytes": 57245,
+          "pngBytes": 1140,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-piano-playing.gif",
+          "png": "nightcap/408/clawd-piano-playing.png",
+          "gifBytes": 65504,
+          "pngBytes": 1436,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-piano-playing.gif",
+          "png": "nightcap/618/clawd-piano-playing.png",
+          "gifBytes": 125462,
+          "pngBytes": 3301,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "strings-playing",
+      "label": "拉小提琴",
+      "description": "抵着一把小提琴、右手拉着长弓，半眯着眼拉得入神——「在拉琴」「给你拉一首」",
+      "outfit": "nightcap",
+      "stickerFrame": 6,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 6,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 4,
+        "top": 98,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-strings-playing.gif",
+          "png": "nightcap/300/clawd-strings-playing.png",
+          "gifBytes": 69649,
+          "pngBytes": 1105,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-strings-playing.gif",
+          "png": "nightcap/408/clawd-strings-playing.png",
+          "gifBytes": 79043,
+          "pngBytes": 1424,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-strings-playing.gif",
+          "png": "nightcap/618/clawd-strings-playing.png",
+          "gifBytes": 152124,
+          "pngBytes": 3096,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "bell",
+      "label": "摇铃铛",
+      "description": "右手提着小金铃一抖一收地摇，铃舌甩到哪边哪边冒音符，最后高高举起叮一下——「叮叮当」「圣诞快乐」",
+      "outfit": "nightcap",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 67,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-bell.gif",
+          "png": "nightcap/300/clawd-bell.png",
+          "gifBytes": 62935,
+          "pngBytes": 1126,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-bell.gif",
+          "png": "nightcap/408/clawd-bell.png",
+          "gifBytes": 72192,
+          "pngBytes": 1431,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-bell.gif",
+          "png": "nightcap/618/clawd-bell.png",
+          "gifBytes": 137251,
+          "pngBytes": 3151,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "mail",
+      "label": "送信",
+      "description": "掀开包盖抽出一封火漆信，举过头顶亮一颗星，再捧到身前往前一递——「有你的信」「给你」",
+      "outfit": "nightcap",
+      "stickerFrame": 18,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 18,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 63,
+        "top": 89,
+        "side": 190
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-mail.gif",
+          "png": "nightcap/300/clawd-mail.png",
+          "gifBytes": 57014,
+          "pngBytes": 1123,
+          "fill": 0.59
+        },
+        "408": {
+          "scale": 2,
+          "gif": "nightcap/408/clawd-mail.gif",
+          "png": "nightcap/408/clawd-mail.png",
+          "gifBytes": 101366,
+          "pngBytes": 2217,
+          "fill": 0.87
+        },
+        "618": {
+          "scale": 3,
+          "gif": "nightcap/618/clawd-mail.gif",
+          "png": "nightcap/618/clawd-mail.png",
+          "gifBytes": 158875,
+          "pngBytes": 4326,
+          "fill": 0.86
+        }
+      }
+    },
+    {
+      "id": "present",
+      "label": "送礼物",
+      "description": "把系着金蝴蝶结的红礼物盒托过头顶晃两下，转个身捧过去、眯着眼笑——「送你」「圣诞礼物」「节日快乐」",
+      "outfit": "nightcap",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 70,
+        "side": 227
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-present.gif",
+          "png": "nightcap/300/clawd-present.png",
+          "gifBytes": 51260,
+          "pngBytes": 1050,
+          "fill": 0.72
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-present.gif",
+          "png": "nightcap/408/clawd-present.png",
+          "gifBytes": 58352,
+          "pngBytes": 1353,
+          "fill": 0.53
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-present.gif",
+          "png": "nightcap/618/clawd-present.png",
+          "gifBytes": 110624,
+          "pngBytes": 3036,
+          "fill": 0.7
+        }
+      }
+    },
+    {
+      "id": "skating",
+      "label": "溜冰",
+      "description": "穿着冰刀一左一右地蹬，转两圈差点摔、一扑稳住——「去溜冰啦」「滑起来」「差点摔了」",
+      "outfit": "nightcap",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 0,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 29,
+        "top": 95,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-skating.gif",
+          "png": "nightcap/300/clawd-skating.png",
+          "gifBytes": 135935,
+          "pngBytes": 1166,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-skating.gif",
+          "png": "nightcap/408/clawd-skating.png",
+          "gifBytes": 153547,
+          "pngBytes": 1467,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-skating.gif",
+          "png": "nightcap/618/clawd-skating.png",
+          "gifBytes": 298321,
+          "pngBytes": 3320,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "snowboard",
+      "label": "滑雪板",
+      "description": "踩着滑雪板蹬起来、板底炸开两团雪，半空往后翻一整圈——「冲呀」「下雪啦」「玩疯了」",
+      "outfit": "nightcap",
+      "stickerFrame": 11,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 11,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 4,
+        "top": 35,
+        "side": 292
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-snowboard.gif",
+          "png": "nightcap/300/clawd-snowboard.png",
+          "gifBytes": 100268,
+          "pngBytes": 1272,
+          "fill": 0.93
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-snowboard.gif",
+          "png": "nightcap/408/clawd-snowboard.png",
+          "gifBytes": 110658,
+          "pngBytes": 1586,
+          "fill": 0.69
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-snowboard.gif",
+          "png": "nightcap/618/clawd-snowboard.png",
+          "gifBytes": 224235,
+          "pngBytes": 3521,
+          "fill": 0.91
+        }
+      }
+    },
+    {
+      "id": "snowman",
+      "label": "堆雪人",
+      "description": "光着脑袋眯眼笑，两只手在他和雪人中间「啪、啪」地拍，雪人戴着他的帽子——「堆好啦」「下雪啦」「圣诞快乐」",
+      "outfit": "nightcap",
+      "stickerFrame": 63,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 62,
+        "to": 66,
+        "startsAt": 63,
+        "frameCount": 5,
+        "durationMs": 340
+      },
+      "box": {
+        "left": 19,
+        "top": 82,
+        "side": 282
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "nightcap/300/clawd-snowman.gif",
+          "png": "nightcap/300/clawd-snowman.png",
+          "gifBytes": 8802,
+          "pngBytes": 1294,
+          "fill": 0.9
+        },
+        "408": {
+          "scale": 1,
+          "gif": "nightcap/408/clawd-snowman.gif",
+          "png": "nightcap/408/clawd-snowman.png",
+          "gifBytes": 9646,
+          "pngBytes": 1619,
+          "fill": 0.66
+        },
+        "618": {
+          "scale": 2,
+          "gif": "nightcap/618/clawd-snowman.gif",
+          "png": "nightcap/618/clawd-snowman.png",
+          "gifBytes": 19562,
+          "pngBytes": 3605,
           "fill": 0.87
         }
       }
@@ -11299,6 +16845,664 @@
           "gifBytes": 96363,
           "pngBytes": 4525,
           "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "bass-playing",
+      "label": "拨低音提琴",
+      "description": "抱着一把比他还高的低音提琴拨弦，拨一下身子一沉——「咚」「来点低音」",
+      "outfit": "winter-fur",
+      "stickerFrame": 4,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 4,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": -1,
+        "top": 77,
+        "side": 222
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-bass-playing.gif",
+          "png": "winter-fur/300/clawd-bass-playing.png",
+          "gifBytes": 76931,
+          "pngBytes": 1300,
+          "fill": 0.7
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-bass-playing.gif",
+          "png": "winter-fur/408/clawd-bass-playing.png",
+          "gifBytes": 86034,
+          "pngBytes": 1614,
+          "fill": 0.51
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-bass-playing.gif",
+          "png": "winter-fur/618/clawd-bass-playing.png",
+          "gifBytes": 166182,
+          "pngBytes": 3600,
+          "fill": 0.68
+        }
+      }
+    },
+    {
+      "id": "bow",
+      "label": "谢幕鞠躬",
+      "description": "两只手一张「当当」，然后右手按着胸口深深鞠一躬——「谢谢」「谢幕」「献丑了」",
+      "outfit": "winter-fur",
+      "stickerFrame": 9,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 9,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 34,
+        "top": 100,
+        "side": 237
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-bow.gif",
+          "png": "winter-fur/300/clawd-bow.png",
+          "gifBytes": 37226,
+          "pngBytes": 1010,
+          "fill": 0.75
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-bow.gif",
+          "png": "winter-fur/408/clawd-bow.png",
+          "gifBytes": 42397,
+          "pngBytes": 1313,
+          "fill": 0.55
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-bow.gif",
+          "png": "winter-fur/618/clawd-bow.png",
+          "gifBytes": 80185,
+          "pngBytes": 2856,
+          "fill": 0.73
+        }
+      }
+    },
+    {
+      "id": "composing",
+      "label": "伏案写谱",
+      "description": "伏在书桌前拿羽毛笔往五线谱上写音，抬头想一下冒出一颗音符——「在写曲子」「想到了」",
+      "outfit": "winter-fur",
+      "stickerFrame": 15,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 15,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 74,
+        "top": 103,
+        "side": 207
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-composing.gif",
+          "png": "winter-fur/300/clawd-composing.png",
+          "gifBytes": 27312,
+          "pngBytes": 1304,
+          "fill": 0.65
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-composing.gif",
+          "png": "winter-fur/408/clawd-composing.png",
+          "gifBytes": 29992,
+          "pngBytes": 1610,
+          "fill": 0.48
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-composing.gif",
+          "png": "winter-fur/618/clawd-composing.png",
+          "gifBytes": 54652,
+          "pngBytes": 3580,
+          "fill": 0.63
+        }
+      }
+    },
+    {
+      "id": "conducting",
+      "label": "指挥",
+      "description": "站在小指挥台上举着指挥棒打拍子，棒尖拖一串金点——「预备——起」「听我的」",
+      "outfit": "winter-fur",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 0,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 54,
+        "top": 90,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-conducting.gif",
+          "png": "winter-fur/300/clawd-conducting.png",
+          "gifBytes": 91731,
+          "pngBytes": 1212,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-conducting.gif",
+          "png": "winter-fur/408/clawd-conducting.png",
+          "gifBytes": 101161,
+          "pngBytes": 1528,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-conducting.gif",
+          "png": "winter-fur/618/clawd-conducting.png",
+          "gifBytes": 202267,
+          "pngBytes": 3358,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "drums-playing",
+      "label": "打鼓",
+      "description": "左边小鼓右边小镲，两根鼓棒举高砸下去、镲一闪——「咚咚锵」「燃起来了」",
+      "outfit": "winter-fur",
+      "stickerFrame": 22,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 22,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 82,
+        "side": 267
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-drums-playing.gif",
+          "png": "winter-fur/300/clawd-drums-playing.png",
+          "gifBytes": 73433,
+          "pngBytes": 1241,
+          "fill": 0.85
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-drums-playing.gif",
+          "png": "winter-fur/408/clawd-drums-playing.png",
+          "gifBytes": 81725,
+          "pngBytes": 1539,
+          "fill": 0.63
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-drums-playing.gif",
+          "png": "winter-fur/618/clawd-drums-playing.png",
+          "gifBytes": 158403,
+          "pngBytes": 3395,
+          "fill": 0.83
+        }
+      }
+    },
+    {
+      "id": "listening-sway",
+      "label": "坐着听",
+      "description": "坐在小琴凳上半眯着眼左右慢慢摇，身边飘音符——「在听」「好听」「陪你听歌」",
+      "outfit": "winter-fur",
+      "stickerFrame": 12,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 12,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 24,
+        "top": 92,
+        "side": 252
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-listening-sway.gif",
+          "png": "winter-fur/300/clawd-listening-sway.png",
+          "gifBytes": 67341,
+          "pngBytes": 1144,
+          "fill": 0.8
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-listening-sway.gif",
+          "png": "winter-fur/408/clawd-listening-sway.png",
+          "gifBytes": 76191,
+          "pngBytes": 1452,
+          "fill": 0.59
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-listening-sway.gif",
+          "png": "winter-fur/618/clawd-listening-sway.png",
+          "gifBytes": 147300,
+          "pngBytes": 3154,
+          "fill": 0.78
+        }
+      }
+    },
+    {
+      "id": "piano-playing",
+      "label": "弹琴",
+      "description": "坐在小琴凳上弹一排小琴键，帽子跟着拍子点，使劲的时候两只手举高砸下去——「在弹琴」「这首给你」",
+      "outfit": "winter-fur",
+      "stickerFrame": 21,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 21,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 29,
+        "top": 92,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-piano-playing.gif",
+          "png": "winter-fur/300/clawd-piano-playing.png",
+          "gifBytes": 60108,
+          "pngBytes": 1202,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-piano-playing.gif",
+          "png": "winter-fur/408/clawd-piano-playing.png",
+          "gifBytes": 67486,
+          "pngBytes": 1508,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-piano-playing.gif",
+          "png": "winter-fur/618/clawd-piano-playing.png",
+          "gifBytes": 132229,
+          "pngBytes": 3512,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "strings-playing",
+      "label": "拉小提琴",
+      "description": "抵着一把小提琴、右手拉着长弓，半眯着眼拉得入神——「在拉琴」「给你拉一首」",
+      "outfit": "winter-fur",
+      "stickerFrame": 6,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 44,
+        "startsAt": 6,
+        "frameCount": 45,
+        "durationMs": 3000
+      },
+      "box": {
+        "left": 4,
+        "top": 98,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-strings-playing.gif",
+          "png": "winter-fur/300/clawd-strings-playing.png",
+          "gifBytes": 85222,
+          "pngBytes": 1241,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-strings-playing.gif",
+          "png": "winter-fur/408/clawd-strings-playing.png",
+          "gifBytes": 94548,
+          "pngBytes": 1541,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-strings-playing.gif",
+          "png": "winter-fur/618/clawd-strings-playing.png",
+          "gifBytes": 184198,
+          "pngBytes": 3352,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "bell",
+      "label": "摇铃铛",
+      "description": "右手提着小金铃一抖一收地摇，铃舌甩到哪边哪边冒音符，最后高高举起叮一下——「叮叮当」「圣诞快乐」",
+      "outfit": "winter-fur",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 67,
+        "side": 232
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-bell.gif",
+          "png": "winter-fur/300/clawd-bell.png",
+          "gifBytes": 82482,
+          "pngBytes": 1287,
+          "fill": 0.73
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-bell.gif",
+          "png": "winter-fur/408/clawd-bell.png",
+          "gifBytes": 91781,
+          "pngBytes": 1600,
+          "fill": 0.54
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-bell.gif",
+          "png": "winter-fur/618/clawd-bell.png",
+          "gifBytes": 178020,
+          "pngBytes": 3516,
+          "fill": 0.71
+        }
+      }
+    },
+    {
+      "id": "mail",
+      "label": "送信",
+      "description": "掀开包盖抽出一封火漆信，举过头顶亮一颗星，再捧到身前往前一递——「有你的信」「给你」",
+      "outfit": "winter-fur",
+      "stickerFrame": 18,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 18,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 63,
+        "top": 89,
+        "side": 190
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-mail.gif",
+          "png": "winter-fur/300/clawd-mail.png",
+          "gifBytes": 68884,
+          "pngBytes": 1268,
+          "fill": 0.59
+        },
+        "408": {
+          "scale": 2,
+          "gif": "winter-fur/408/clawd-mail.gif",
+          "png": "winter-fur/408/clawd-mail.png",
+          "gifBytes": 128202,
+          "pngBytes": 2539,
+          "fill": 0.87
+        },
+        "618": {
+          "scale": 3,
+          "gif": "winter-fur/618/clawd-mail.gif",
+          "png": "winter-fur/618/clawd-mail.png",
+          "gifBytes": 202583,
+          "pngBytes": 5024,
+          "fill": 0.86
+        }
+      }
+    },
+    {
+      "id": "present",
+      "label": "送礼物",
+      "description": "把系着金蝴蝶结的红礼物盒托过头顶晃两下，转个身捧过去、眯着眼笑——「送你」「圣诞礼物」「节日快乐」",
+      "outfit": "winter-fur",
+      "stickerFrame": 28,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 28,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 64,
+        "top": 70,
+        "side": 227
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-present.gif",
+          "png": "winter-fur/300/clawd-present.png",
+          "gifBytes": 60089,
+          "pngBytes": 1180,
+          "fill": 0.72
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-present.gif",
+          "png": "winter-fur/408/clawd-present.png",
+          "gifBytes": 67021,
+          "pngBytes": 1476,
+          "fill": 0.53
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-present.gif",
+          "png": "winter-fur/618/clawd-present.png",
+          "gifBytes": 130698,
+          "pngBytes": 3294,
+          "fill": 0.7
+        }
+      }
+    },
+    {
+      "id": "skating",
+      "label": "溜冰",
+      "description": "穿着冰刀一左一右地蹬，转两圈差点摔、一扑稳住——「去溜冰啦」「滑起来」「差点摔了」",
+      "outfit": "winter-fur",
+      "stickerFrame": 0,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 89,
+        "startsAt": 0,
+        "frameCount": 90,
+        "durationMs": 6000
+      },
+      "box": {
+        "left": 29,
+        "top": 95,
+        "side": 242
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-skating.gif",
+          "png": "winter-fur/300/clawd-skating.png",
+          "gifBytes": 169760,
+          "pngBytes": 1313,
+          "fill": 0.77
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-skating.gif",
+          "png": "winter-fur/408/clawd-skating.png",
+          "gifBytes": 187459,
+          "pngBytes": 1631,
+          "fill": 0.56
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-skating.gif",
+          "png": "winter-fur/618/clawd-skating.png",
+          "gifBytes": 367677,
+          "pngBytes": 3625,
+          "fill": 0.74
+        }
+      }
+    },
+    {
+      "id": "snowboard",
+      "label": "滑雪板",
+      "description": "踩着滑雪板蹬起来、板底炸开两团雪，半空往后翻一整圈——「冲呀」「下雪啦」「玩疯了」",
+      "outfit": "winter-fur",
+      "stickerFrame": 11,
+      "stillInLoop": true,
+      "loop": {
+        "segment": null,
+        "from": 0,
+        "to": 47,
+        "startsAt": 11,
+        "frameCount": 48,
+        "durationMs": 3200
+      },
+      "box": {
+        "left": 4,
+        "top": 35,
+        "side": 292
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-snowboard.gif",
+          "png": "winter-fur/300/clawd-snowboard.png",
+          "gifBytes": 121785,
+          "pngBytes": 1423,
+          "fill": 0.93
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-snowboard.gif",
+          "png": "winter-fur/408/clawd-snowboard.png",
+          "gifBytes": 132406,
+          "pngBytes": 1735,
+          "fill": 0.69
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-snowboard.gif",
+          "png": "winter-fur/618/clawd-snowboard.png",
+          "gifBytes": 268779,
+          "pngBytes": 3823,
+          "fill": 0.91
+        }
+      }
+    },
+    {
+      "id": "snowman",
+      "label": "堆雪人",
+      "description": "光着脑袋眯眼笑，两只手在他和雪人中间「啪、啪」地拍，雪人戴着他的帽子——「堆好啦」「下雪啦」「圣诞快乐」",
+      "outfit": "winter-fur",
+      "stickerFrame": 63,
+      "stillInLoop": true,
+      "loop": {
+        "segment": "sticker",
+        "from": 62,
+        "to": 66,
+        "startsAt": 63,
+        "frameCount": 5,
+        "durationMs": 340
+      },
+      "box": {
+        "left": 9,
+        "top": 77,
+        "side": 292
+      },
+      "sizes": {
+        "300": {
+          "scale": 1,
+          "gif": "winter-fur/300/clawd-snowman.gif",
+          "png": "winter-fur/300/clawd-snowman.png",
+          "gifBytes": 10663,
+          "pngBytes": 1480,
+          "fill": 0.93
+        },
+        "408": {
+          "scale": 1,
+          "gif": "winter-fur/408/clawd-snowman.gif",
+          "png": "winter-fur/408/clawd-snowman.png",
+          "gifBytes": 11565,
+          "pngBytes": 1818,
+          "fill": 0.69
+        },
+        "618": {
+          "scale": 2,
+          "gif": "winter-fur/618/clawd-snowman.gif",
+          "png": "winter-fur/618/clawd-snowman.png",
+          "gifBytes": 23711,
+          "pngBytes": 3872,
+          "fill": 0.91
         }
       }
     }
