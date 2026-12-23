@@ -505,7 +505,8 @@ async function exportOutfit(name) {
 
 // 换装 zip（--package-outfits）：每一套的整包打成一个 clawds-new-clothes-outfits-v<版本>.zip，给 Release 附的那一份。
 // 衣服名单从 outfits/*.cjs 读（_ 开头的草稿不算）：包里有什么由仓库决定，不由这台电脑上跑过哪几套决定，哪套缺 manifest-<o>.json 就停下。
-// 基础那个全量 zip 是先打包、后盖章（包里的图没有署名，老问题，另开一单）；这里反过来，先 stampTree 这几个目录（盖过的跳过）再打包。
+// 基础那个全量 zip：npm run export 当场打的那一个是先打包、后盖章（包里的图没有署名，也还没有 anatomy-check.json，老问题，另开一单）；
+// 发版附的那一个是 npm run check 之后用 npm run package（就是 --package-only）重打的，那时图已经盖过。这里反过来，先 stampTree 这几个目录（盖过的跳过）再打包。
 // 不带 stickers/：和全量 zip 不带它是同一个理由——618 那档在不在，全看这台电脑跑没跑过 --stickers；manifest-<o>.json 的 stickers 那一节写着 inArchive: false。
 // 衣服包进了 git 就可能悄悄过期（加了一支动作、改了 motion / engine，却只跑了 npm run export）：打包前拿每份 manifest-<o>.json 和眼下的 STATES、VARIANTS 对一遍，
 // 再看盘上每支 GIF 的帧数，对不上就停，提示先 npm run export:outfits。只对得出「少了一支、帧数 / 延时 / 关键帧变了」，同样帧数里画法变了这里查不出来

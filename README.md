@@ -144,6 +144,10 @@ GIF、静图和 300 档贴纸，不穿衣服的和五套衣服的，都已经在
 | `npm run preview` | prints the link to `preview.html`, a gallery with pause, dark mode and keyframes · 打印预览页的地址 |
 | `npm run check:outfits` | every frame of every move, wearing each of the five outfits · 五套衣服都穿上整套查 |
 | `npm run docs:states` | after `export`: regenerate `docs/states.md` from the manifest · 先导出，再重出动作总表 |
+| `npm run package` | after `export` and `check`: pack the full zip again, with the credits stamped in and `anatomy-check.json` inside · 先导出、再检查，然后重打全量 zip：图里盖好了署名，也装进 `anatomy-check.json` |
+
+The full zip that `npm run export` makes on the spot is packed before the credits are stamped and before `npm run check` has written `anatomy-check.json`, so it is not the one on the Release. That one is packed again after the check: on Node 22 (v1.2.0 was built with 22.24.0), `npm ci && npm run export && npm run check && npm run package` gives the Release asset byte for byte. On Node 26, one number in `frames/juggling/poses.json` differs in its last digit; every pixel is the same.
+`npm run export` 当场打的那个全量 zip 是先打包、后盖章的，那时 `npm run check` 也还没写出 `anatomy-check.json`，所以它不是 Release 上那一个。那一个是查完以后重打的：用 Node 22（v1.2.0 是 22.24.0 打的）跑 `npm ci && npm run export && npm run check && npm run package`，和 Release 附件逐字节相同。换成 Node 26，`frames/juggling/poses.json` 里有一个小数最后一位不一样，像素一个不差。
 
 To show one on a page, respect reduced motion · 放进网页时，记得给「减少动态效果」留一张静图：
 
