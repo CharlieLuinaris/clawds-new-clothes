@@ -12,6 +12,12 @@
 // 缺省那一句（和 README / NOTICE 里可抄的那行一致）：
 //   Clawd animations & engine by Luin Luinaris (https://github.com/luinluinaris); outfits by Charlie Luinaris.
 //   Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.
+// 圣诞装那一身（路径里有一层目录叫 christmas 的：gif/christmas/、static/christmas/、sheets/christmas/、variants/christmas/、stickers/christmas/）
+// 换成下面这一句——那套衣服是我给 Charlie 画的，不是她的设计，跟着图走的名字得写对：
+//   Clawd animations & engine by Luin Luinaris (https://github.com/luinluinaris); Christmas outfit by Luin Luinaris for Charlie.
+//   Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.
+// 不写 --credit 就一张一张挑（creditFor）；写了 --credit，这一趟每张都盖那一句。
+// 「盖过了没有」认得这几句里的任何一句：一张图只带一条署名，换个目录、换个命令再跑一遍也不会叠出第二条。
 
 const fs = require('fs');
 const path = require('path');
@@ -19,7 +25,25 @@ const path = require('path');
 const DEFAULT_CREDIT =
   'Clawd animations & engine by Luin Luinaris (https://github.com/luinluinaris); outfits by Charlie Luinaris. ' +
   'Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.';
+const CHRISTMAS_CREDIT =
+  'Clawd animations & engine by Luin Luinaris (https://github.com/luinluinaris); Christmas outfit by Luin Luinaris for Charlie. ' +
+  'Unofficial fan work. Clawd (c) Anthropic. Code MIT, art CC BY-NC-SA 4.0.';
+// 哪一身换哪一句：键是衣服名，也就是整包和贴纸底下多出来的那一层目录。往后哪一套不是 Charlie 设计的，在这里添一行
+const OUTFIT_CREDITS = { christmas: CHRISTMAS_CREDIT };
+const KNOWN_CREDITS = [DEFAULT_CREDIT, ...Object.values(OUTFIT_CREDITS)];
 const AUTHOR = 'Luin Luinaris';
+const ROOT = path.resolve(__dirname, '..');
+
+// 这一张该盖哪一句：仓库里的图只看仓库里面那一截路径（仓库自己放在哪、上一层叫什么都不算），仓库外面的图看传进来的那一截
+function creditFor(file) {
+  const rel = path.relative(ROOT, path.resolve(file));
+  const inside = rel !== '' && !rel.startsWith('..') && !path.isAbsolute(rel);
+  const dirs = path.dirname(inside ? rel : path.normalize(file)).split(path.sep);
+  for (const [outfit, credit] of Object.entries(OUTFIT_CREDITS)) if (dirs.includes(outfit)) return credit;
+  return DEFAULT_CREDIT;
+}
+// 盖过了：是这一趟要盖的那句，或者认得的任何一句
+const stampedWith = (text, credit) => text === credit || KNOWN_CREDITS.includes(text);
 
 // ── CRC32（PNG 块尾巴要的那一个）──
 const CRC_TABLE = (() => {
@@ -57,7 +81,7 @@ function stampPng(buf, credit) {
     if (type === 'IHDR') afterIHDR = pos + 12 + len;
     if (type === 'tEXt') {
       const z = data.indexOf(0);
-      if (z > 0 && data.toString('latin1', 0, z) === 'Comment' && data.toString('latin1', z + 1) === credit) return null;
+      if (z > 0 && data.toString('latin1', 0, z) === 'Comment' && stampedWith(data.toString('latin1', z + 1), credit)) return null;
     }
     if (type === 'IEND') break;
     pos += 12 + len;
@@ -97,7 +121,7 @@ function stampGif(buf, credit) {
     const subs = [];
     while (q < buf.length && buf[q] !== 0) { subs.push(buf.subarray(q + 1, q + 1 + buf[q])); q += 1 + buf[q]; }
     q += 1;
-    if (label === 0xfe && Buffer.concat(subs).toString('latin1') === credit) return null;
+    if (label === 0xfe && stampedWith(Buffer.concat(subs).toString('latin1'), credit)) return null;
     p = q;
   }
   const out = [buf.subarray(0, insertAt), gifCommentBlock(credit), buf.subarray(insertAt)];
@@ -112,15 +136,16 @@ function* walk(p) {
   else yield p;
 }
 
-// 给别的脚本调：传目录或文件的列表，回 { stamped, skipped, other }
-function stampTree(targets, credit = DEFAULT_CREDIT, { dry = false } = {}) {
+// 给别的脚本调：传目录或文件的列表，回 { stamped, skipped, other }。credit 不传（export.cjs 都不传）就一张一张按路径挑
+function stampTree(targets, credit = null, { dry = false } = {}) {
   let stamped = 0, skipped = 0, other = 0;
   for (const t of targets) {
     for (const f of walk(t)) {
       const ext = path.extname(f).toLowerCase();
       if (ext !== '.png' && ext !== '.gif') { other++; continue; }
       const buf = fs.readFileSync(f);
-      const out = ext === '.png' ? stampPng(buf, credit) : stampGif(buf, credit);
+      const line = credit || creditFor(f);
+      const out = ext === '.png' ? stampPng(buf, line) : stampGif(buf, line);
       if (!out) { skipped++; continue; }
       if (!dry) fs.writeFileSync(f, out);
       stamped++;
@@ -133,7 +158,7 @@ function main(argv) {
   const args = argv.slice(2);
   const dry = args.includes('--dry');
   const ci = args.indexOf('--credit');
-  const credit = ci >= 0 ? String(args[ci + 1] || DEFAULT_CREDIT) : DEFAULT_CREDIT;
+  const credit = ci >= 0 ? String(args[ci + 1] || DEFAULT_CREDIT) : null;
   const targets = args.filter((a, i) => !a.startsWith('--') && !(ci >= 0 && i === ci + 1));
   if (!targets.length) { console.error('用法：node tools/stamp-credits.cjs <目录或文件>… [--dry] [--credit "一句话"]'); process.exit(2); }
   const { stamped, skipped, other } = stampTree(targets, credit, { dry });
@@ -141,4 +166,4 @@ function main(argv) {
 }
 
 if (require.main === module) main(process.argv);
-module.exports = { stampPng, stampGif, stampTree, DEFAULT_CREDIT, crc32 };
+module.exports = { stampPng, stampGif, stampTree, creditFor, DEFAULT_CREDIT, CHRISTMAS_CREDIT, OUTFIT_CREDITS, crc32 };

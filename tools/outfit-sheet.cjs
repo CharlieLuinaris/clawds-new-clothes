@@ -20,12 +20,14 @@ const ORIGINALS = originalsAt >= 0 ? path.resolve(argv[originalsAt + 1]) : null;
 const rest = argv.filter((_, i) => originalsAt < 0 || (i !== originalsAt && i !== originalsAt + 1));
 const OUT = rest[0] || path.join(ROOT, 'outfits/preview/sheet-outfits.png');
 
-// 一行一件：a、b 是同一件衣服的背面和正面，不再分两行（上一版把 a、b 当两件，一套占两行，四个 *-b.cjs 也跟着删了）
+// 一行一件：a、b 是同一件衣服的背面和正面，不再分两行（上一版把 a、b 当两件，一套占两行，四个 *-b.cjs 也跟着删了）。
+// 第五套圣诞（1223）是我在他身板上直接起的稿，没有原稿：front / back 写 null，带 --originals 时原稿那一格写三句它从哪来
 const ROWS = [
   { outfit: 'aviator', label: '飞行帽', front: 'aviator-b', back: 'aviator-a' },
   { outfit: 'beret', label: '贝雷帽', front: 'beret-b', back: 'beret-a' },
   { outfit: 'nightcap', label: '睡帽', front: 'nightcap-b', back: 'nightcap-a' },
-  { outfit: 'winter-fur', label: '风雪帽', front: 'winter-fur-b', back: 'winter-fur-a' }
+  { outfit: 'winter-fur', label: '风雪帽', front: 'winter-fur-b', back: 'winter-fur-a' },
+  { outfit: 'christmas', label: '圣诞', front: null, back: null, note: ['这一套没有原稿', '照录屏里那顶圣诞帽的点子', '在他自己的格子上起的稿'] }
 ];
 // 动作那几列：和 --preview 前五张同一组帧（待机首帧就是静图；走路第 10 帧侧身；睡着首帧帽子躺地上；挥手第 20 帧手举过帽顶；被抱起来首帧帽子横挪）
 const ACTIONS = [['walking', 10, '走路'], ['sleeping', 0, '睡着'], ['waving', 20, '挥手'], ['hugged', 0, '被抱起来']];
@@ -87,7 +89,7 @@ async function original(name, maxW, maxH, maxScale = 1) {
     if (r) comps.push({ input: await rule(W, 1), left: 0, top });
     // 原稿格：左上角写这是哪一套，下面摆她的图——正面 b 在前、原样大小；背面 a 在旁边、小一号，头上各标一行是哪一面
     comps.push({ input: text(ORIG_W, 30, row.label, { size: 18, color: DIM, anchor: 'start', x: 4 }), left: xs[0], top: top + 4 });
-    if (ORIGINALS) {
+    if (ORIGINALS && row.front) {
       const room = ROW_H - PAD * 2 - 30, cap = 20;
       const front = await original(row.front, FRONT_W, room - cap);
       const back = await original(row.back, BACK_W, Math.round((room - cap) * 0.6), 0.5);
@@ -96,6 +98,10 @@ async function original(name, maxW, maxH, maxScale = 1) {
       comps.push({ input: back.buf, left: bx, top: floor - back.h });
       comps.push({ input: text(FRONT_W, cap, '正面 b', { size: 13, color: DIM }), left: xs[0], top: floor - front.h - cap });
       comps.push({ input: text(BACK_W, cap, '背面 a', { size: 13, color: DIM }), left: xs[0] + FRONT_W + PAD, top: floor - back.h - cap });
+    } else if (ORIGINALS) {
+      // 没有原稿的那一套：原稿格里写一句它从哪来，一行一句，贴着这一行的底边往上排
+      for (const [n, line] of (row.note || []).entries())
+        comps.push({ input: text(ORIG_W, 24, line, { size: 15, color: DIM, anchor: 'start', x: 4 }), left: xs[0], top: floor - 24 * (row.note.length - n) });
     }
     comps.push({ input: await frame('idle', 0, null, CROP1, 1), left: xs[1], top: floor - CROP1.height });
     comps.push({ input: await frame('idle', 0, row.outfit, CROP2, 2), left: xs[2], top: floor - CROP2.height * 2 });
