@@ -28,7 +28,7 @@ This MIT License covers the code in this repository: the files whose SPDX
 header names the MIT license, plus the files REUSE.toml marks as MIT.
 
 It does NOT cover:
-- the artwork (the four outfit designs in outfits/, the exported GIF / PNG /
+- the artwork (the five outfit designs in outfits/, the exported GIF / PNG /
   sticker files and the other export outputs listed in NOTICE, and the docs),
   which is offered under CC BY-NC-SA 4.0, see LICENSES/CC-BY-NC-SA-4.0.txt;
 - the Clawd character, or the names and logos "Clawd", "Claude",
@@ -39,7 +39,7 @@ This is an unofficial fan work, not made by, affiliated with, sponsored by or
 endorsed by Anthropic.
 
 MIT 只管这个仓库里的代码（文件头写着 MIT 的那些，和 REUSE.toml 标成 MIT 的那些）。
-四套衣服的设计、导出的 GIF / PNG / 贴纸（连同 NOTICE 里列的其他导出件）和文档是美术，
+五套衣服的设计、导出的 GIF / PNG / 贴纸（连同 NOTICE 里列的其他导出件）和文档是美术，
 走 CC BY-NC-SA 4.0。
 Clawd 这个角色，和「Clawd」「Claude」「Claude Code」「Anthropic」这些名字与标识，
 都属于 Anthropic，两份许可都不涉及。这是非官方的同人作品。

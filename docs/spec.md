@@ -1,6 +1,6 @@
 # 统一规格 · Spec
 
-所有动作、所有衣服、所有导出都守着这一页。改之前先想好：老的 48 支要不要跟着重出，`npm run export` 之后 `gif/`、`static/` 会不会有一个字节变了。
+所有动作、所有衣服、所有导出都守着这一页。改之前先想好：老的 62 支要不要跟着重出，`npm run export` 之后 `gif/`、`static/` 会不会有一个字节变了。
 Every move, every outfit and every export follows this page.
 
 ## 画布 · Canvas
@@ -20,6 +20,7 @@ Every move, every outfit and every export follows this page.
 - 一圈只能是 **45 帧（3 秒）/ 48 帧（3.2 秒，等人的循环）/ 90 帧（6 秒，长的）**；晕乎乎是唯一的 36 帧（2.4 秒，v8 起就这样）。
 - 三把尺：**主位移 ≥ 10 px、次位移 5 px、1–3 px 的量一律不写**（70 pt 下 10 px 才 2.3 pt）；每支至少一处**一帧到位的大步**（起跳、落地、砸、甩），其余用停拍换时长；眨眼闭两帧，各支错开。
 - 静止段别超过 9 帧：相邻两帧整张逐像素相同就算同一段。
+- 有的接入方不放 GIF，按 bpm 一帧一帧往前走：模块写 `beatFrames`（节拍帧）告诉它强拍落在哪几帧；有循环段的按段放 `from`…`to−1`，没分段的放整圈。规矩在 `states/README.md` 的 `beatFrames` 那一行，每支的数在 `docs/states.md`。
 
 ## 首帧与减少动态 · First frame & reduced motion
 
@@ -43,7 +44,8 @@ Every move, every outfit and every export follows this page.
 - 每一层都保留 300 × 300 画布，叠在同一原点就能拼回去；空层可以跳过。
 - 背带 `strap` 按衣服的不透明区域裁过，每个像素都在衣服里；`strap-chain` 只有表链和怀表。
 - 打字头顶的像素字、写信的短划、举牌的勾和叉都在 `lettering` 层。
-- 新动作（`states/`）只能画 `paper`、`letter`、`props`、`lettering`、`effects` 五层；身子、衣服、眼睛、帽子、包、手、脚由姿势驱动，这样四套衣服才自动穿得上。
+- 新动作（`states/`）只能画 `paper`、`letter`、`props`、`lettering`、`effects` 五层；身子、衣服、眼睛、帽子、包、手、脚由姿势驱动，这样五套衣服才自动穿得上。
+- 整只按 90° 翻的帧（`tool.spin`，滑雪板的空翻）只转人和他身上的那些层，`paper`（地、背后的光）和 `effects`（雪沫、星）留在原地。
 
 ## 小尺寸 · Small sizes
 
@@ -61,9 +63,9 @@ Every move, every outfit and every export follows this page.
 
 | 档 · size | 倍数 · scale | 进 git · committed |
 |---|---|---|
-| 300 | 48 支全是 ×1（人挪到正中） | ✅ `stickers/300/` |
+| 300 | 62 支全是 ×1，五套衣服也是（人挪到正中） | ✅ `stickers/300/`、`stickers/<衣服>/300/` |
 | 408 | 方框 ≤ 204 的 ×2，其余 ×1 | 重出 · rebuild |
-| 618 | 方框 ≤ 206 的 ×3，其余 ×2 | 重出 · rebuild |
+| 618 | 方框 ≤ 206 的 ×3，其余 ×2；穿上衣服外框缩到 154 以内的 ×4 | 重出 · rebuild |
 
 不拉非整数倍：×1.5 的话同一格有的放成 7 有的放成 8，人一动边就在抖。每帧最外一圈必须透明；任何一档 GIF 超过 500 KB（iMessage 一张的上限）会提醒。索引在 `stickers/stickers.json`。
 

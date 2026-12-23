@@ -1,11 +1,13 @@
 clawds-new-clothes
 Copyright 2026 Charlie Luinaris
 
-Animation and engine, from the first prototype to all 48 moves, plus the
+Animation and engine, from the first prototype to all 62 moves, plus the
 outfit layers, checks and export tools: Luin Luinaris
 (https://github.com/luinluinaris).
 The London postie concept, the pixel corrections and the four outfits
 (aviator, beret, nightcap, winter fur): Charlie Luinaris.
+The fifth outfit, the Christmas one, designed and drawn for Charlie:
+Luin Luinaris.
 
 UNOFFICIAL FAN WORK
 Clawd is a character created by and belonging to Anthropic
@@ -26,9 +28,10 @@ LICENSING
   npm run export puts into the full zip)
 - Artwork: CC BY-NC-SA 4.0, see LICENSES/CC-BY-NC-SA-4.0.txt.
   outfits/aviator.cjs, outfits/beret.cjs, outfits/nightcap.cjs,
-  outfits/winter-fur.cjs, gif/, static/, sheets/, variants/, stickers/
-  (including the outfit packs in gif/<outfit>/, static/<outfit>/,
-  sheets/<outfit>/, variants/<outfit>/ and stickers/<outfit>/),
+  outfits/winter-fur.cjs, outfits/christmas.cjs, gif/, static/, sheets/,
+  variants/, stickers/ (including the outfit packs in gif/<outfit>/,
+  static/<outfit>/, sheets/<outfit>/, variants/<outfit>/ and
+  stickers/<outfit>/),
   docs/, README.md, CHANGELOG.md, ATTRIBUTION.md, NOTICE,
   states/README.md, outfits/README.md, and the outputs that are not
   committed: frames/, keyframes/, parts/, lockscreen/, keyframes-atlas.png,
@@ -56,8 +59,9 @@ THIRD-PARTY DEPENDENCIES (installed by npm, not bundled)
 clawds-new-clothes
 版权所有 2026 Charlie Luinaris
 
-动画与引擎（从底稿到四十八支）、换装图层、检查与导出工具：Luin Luinaris。
+动画与引擎（从底稿到六十二支）、换装图层、检查与导出工具：Luin Luinaris。
 老伦敦信差的设定、像素修订与四套衣服（飞行帽、贝雷帽、睡帽、风雪帽）：Charlie Luinaris。
+第五套圣诞装，给 Charlie 设计、画成点阵的：Luin Luinaris。
 
 非官方同人作品：Clawd 是 Anthropic 创作并拥有的角色；「Clawd」「Claude」「Claude Code」
 「Anthropic」这些名称与标识的一切权利归 Anthropic, PBC。本项目不是 Anthropic 出品，

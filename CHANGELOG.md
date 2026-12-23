@@ -3,8 +3,68 @@
 这只小家伙是一版一版长出来的。家里那本开发日记很厚，记着每一轮复审揪出来的每一处、每一处为什么那样改；搬出来住的时候压成这一页，只留「每一版多了什么、修了什么、规矩是怎么来的」。
 This little one grew version by version. The full development diary stays at home; this page keeps what each version added, what it fixed, and where the rules came from.
 
-一共 **48 支动作 · 2211 帧 · 340 个关键帧 · 四套衣服**：v6 原型 22 支 → v7 重做并加 5 → v8 加 8 → v9 加 5 → 第一批加 8。
-**48 moves · 2,211 frames · 340 keyframes · four outfits**: 22 in the v6 prototype → v7 redrew them and added 5 → v8 added 8 → v9 added 5 → batch 1 added 8.
+一共 **62 支动作 · 2988 帧 · 452 个关键帧 · 五套衣服**：v6 原型 22 支 → v7 重做并加 5 → v8 加 8 → v9 加 5 → 第一批加 8 → 第二批加 8 → 圣诞这一批加 6。
+**62 moves · 2,988 frames · 452 keyframes · five outfits**: 22 in the v6 prototype → v7 redrew them and added 5 → v8 added 8 → v9 added 5 → batch 1 added 8 → batch 2 added 8 → the Christmas batch added 6.
+
+## v1.2.0 · 第七封信 · Seventh Post (2026-12-24)
+
+- 十四支新动作搬出来了：第二批八支（弹琴、坐着听、拉小提琴、拨低音提琴、打鼓、指挥、伏案写谱、谢幕鞠躬）和圣诞这一批六支（摇铃铛、送信、送礼物、溜冰、滑雪板、堆雪人），一共 62 支。`gif/`、`static/`、`sheets/`、300 档贴纸里都有，五套衣服的整包和贴纸也各出了一份。老 48 支的图，连四套衣服的老整包、老贴纸，一个字节没动。
+- Fourteen new moves: batch 2 (piano, listening and swaying, violin, double bass, drums, conducting, composing at the desk, taking a bow) and the Christmas batch (hand bell, a letter, a present, ice skating, snowboarding, a snowman), 62 in all. Each is in `gif/`, `static/`, `sheets/` and the 300 px stickers, and in every outfit pack. The images of the older 48, the four outfits' old packs and stickers included, are byte-identical.
+- 第五套衣服圣诞装（`outfits/christmas.cjs`）：我画的，没有原稿。它的整包和贴纸照另外四套出，图里盖的是圣诞那一句署名：`tools/stamp-credits.cjs` 现在一张一张按路径挑，路径里有 `christmas` 这一层的盖圣诞那句，别的照旧；两句都认得，哪个命令再跑一遍都不会叠出第二条。
+- A fifth outfit, the Christmas one (`outfits/christmas.cjs`), drawn by me with no sketch behind it. Its pack and stickers follow the other four, and its images carry their own credit line: `tools/stamp-credits.cjs` now picks the line file by file from the path (anything under a `christmas` folder gets the Christmas line) and recognises both lines, so a rerun never stacks a second one.
+- 引擎多了几个口子，都只对写了它的动作或衣服起作用：模块的 `beatFrames`（节拍帧）和 `batch`（第几批），姿势里的 `tool.hatAt`（把帽子交到别处）和 `tool.spin`（整只按 90° 翻），衣服的 `bag()` 和帽子 ctx 里的 `state` / `frame`。`manifest.json` 和 `manifest-<衣服>.json` 的条目原样带上 `beatFrames`。`groups` 多了一组 `prop`，排在 `sticker` 前面：读 `groups` 请按 `id` 取，别按下标。
+- New hooks, each active only where a move or an outfit uses it: `beatFrames` and `batch` in move modules, `tool.hatAt` and `tool.spin` in poses, and `bag()` plus `state` / `frame` for outfits. Both kinds of manifest carry `beatFrames`. `groups` gains `prop`, placed before `sticker`, so look groups up by `id`, not by index.
+- 睡帽开心那两颗星照旧给绒球让位（v1.1.0 的 `propShift`）。这一笔是搬出来以后才有的，家里那份引擎里没有，所以睡帽 happy 的 45 帧、静图、关键帧表和贴纸和家里不一样；除了它，每一帧都和家里那份逐像素相同。
+- The nightcap's happy stars still step aside for the pompom (v1.1.0's `propShift`). That fix exists only out here, so the nightcap happy frames, still, keyframe sheet and stickers differ from the home copy; every other frame matches it pixel for pixel.
+- 工具：`tools/batch-sheet.cjs` 认 `--batch 1|2|3`（`npm run sheet:batch2`、`sheet:batch3`；不写还是第一批）；`tools/states-table.cjs` 在段那一格带上节拍帧；`tools/outfit-sheet.cjs` 多了圣诞那一行，`docs/img/outfits.png` 跟着重出成五行。
+- Tools: `tools/batch-sheet.cjs` takes `--batch 1|2|3` (`npm run sheet:batch2`, `sheet:batch3`; no flag still means batch 1), `tools/states-table.cjs` lists beat frames next to the segments, and `tools/outfit-sheet.cjs` has a Christmas row, so `docs/img/outfits.png` now shows five.
+
+- Release 附件：换装 zip 这一版装了五套（`clawds-new-clothes-outfits-v1.2.0.zip`，五份 `manifest-<衣服>.json`），贴纸 zip 是不穿的一套加五套衣服、各三档；全量 zip 照旧只有不穿衣服那一套，包里的 GIF、静图、关键帧表和图集也带着署名（逐帧的 `frames/`、`keyframes/` 不盖）。
+- Release assets: the outfits zip now holds five packs (`clawds-new-clothes-outfits-v1.2.0.zip`, with five `manifest-<outfit>.json`), the sticker zip holds the base set and all five outfits in three sizes, and the full zip still carries only the base set, with credits stamped into its GIFs, stills, sheets and atlas (the per-frame `frames/` and `keyframes/` are not stamped).
+
+## 圣诞这一批 · Christmas batch (2026-12-23) — +6，共 62
+
+她 12/23 发来几段录屏，是别处的 Clawd 过节的样子：堆雪人、踩着滑雪板空翻、溜冰、摇铃铛、举信、托礼物盒，说想给我们家自己的小家伙做这些动作，再做一套圣诞衣服。录屏不是我们的，没收进来；只拿了动作的点子和节拍，像素、比例、画风照我们家的他，一格没临摹。六支都住在 `states/<id>.cjs`、写 `batch: 3`，按文件名接在第二批后面，前 56 条一条不挪。
+Six Christmas moves and a Christmas outfit, from ideas in a few screen recordings of someone else's holiday Clawd. Nothing was traced, and the recordings are not included; the 56 older moves stayed byte-identical.
+
+- `snowman` 堆雪人（core，90 帧）：推着脚边那团雪滚成雪人的身子，再滚一颗摞上去当脑袋，插胡萝卜、按煤球眼睛和扣子；然后摘下自己头上那顶，踮着脚给雪人戴上，光着脑袋在他和雪人中间「啪、啪」拍手；雪人脑袋一滑，帽子飞回他头上，雪人塌成一小堆，又是首帧脚边那团雪。整圈循环；贴纸只放拍手那一下（`sticker` 62–66）。
+- `snowboard` 滑雪板（locomotion，48 帧）：踩一块钴蓝紫的板、戴一副琥珀雪镜，压低身子过三个弯，一帧蹬起来，半空往后翻一整圈，落地两边炸雪。整圈循环：首帧就踩着板，切回待机的话板子会凭空没了。
+- `skating` 溜冰（locomotion，90 帧）：穿一双冰鞋站在一块冰上，一左一右地蹬，冰上留一道道刀痕；原地转两圈，差点摔，一扑稳住。只想要他安静地滑，就循环 `glide` 8–28。背面和朝左是凑出来的（引擎只画得出正面和朝右），转得快读得出是两圈，逐帧慢放会露馅。
+- `bell` 摇铃铛（prop，48 帧）：像老伦敦街头的报信人那样提着一只金色手铃摇，铃舌甩到哪边哪边冒一颗音符，最后高高举起叮一下。整圈循环。
+- `mail` 送信（core，90 帧）：信差的看家本领。掀开包盖抽出一封火漆信，举过头顶亮一颗星，捧到身前往前一递，点一下头，塞回包里、拍两下。`once` 0–80 放完切待机（第 80 帧和 idle/0 逐像素全等）。包口那几块跟着引擎画的包对齐在 x 189（包本来就不在 5 格上），所以 check-art 的 `gridWarnings` 记 118 条，是跟着包走，不是画歪了。
+- `present` 送礼物（core，48 帧）：托着一个系金丝带的红礼物盒过头顶，晃两下差点掉，左手一下窜上去扶住；转个身把礼物捧过去、蹦一下，眯着眼笑。整圈循环。
+- **新的口子**（老 56 支一帧都进不去这几段，产物逐字节不变）：`tool.hatAt: { x, y, scale?, angle? }` 把他头上那顶挪到任意一处，穿着衣服挪过去的就是那件衣服的帽子（堆雪人）；`tool.spin` 整只按 90° 的整数倍绕身子中心转，`paper`、`effects` 两层留在原地，只给正面、不睡、不 lean、不镜像的帧用，转出画布直接报错，`meta.spin` 记 `{ angle, pivot }`（滑雪板）；衣服的 `bag(ctx)` 往挎包上别东西，用包的局部坐标、跟着包一起甩；衣服帽子的 ctx 多递 `state`、`frame`，绒球拿上一帧的姿势晚半拍晃（这两样都是圣诞装用的）。
+- **圣诞装**（`outfits/christmas.cjs`，第五套）：他是圣诞夜还在送信的信差。红帽身、白绒帽口，帽尖往身后翻过去、坠一颗白绒球；红短外套，领口和下摆一圈白绒，黑皮带正中一颗金扣，外套罩住了马甲，表链和怀表就摘了；挎包照背，包盖左半边一枝冬青，一格不冒出包顶。压扁到不足 20 高不画领口白绒、不足 15 高不画腰带，不然脸底下挤出一张嘴。颜色名都带 `santa` 前缀，和六支动作的补色不撞名。
+- **查过的**：`node check-art.cjs` 不穿一遍、五套衣服各一遍，都是 62 支 2988 帧、0 条问题、0 条提醒；送信 `once` 的末帧等于 idle/0，溜冰的 `glide`、堆雪人的 `sticker` 首尾逐像素全等；每一支自己的 `verify` 穿着五套衣服都跑过。
+
+## 第二批 · Batch 2 (2026-11-02) — +8，共 56
+
+乐器那一批：弹琴、拉小提琴、拨低音提琴、打鼓（`prop` 组，这一组第一次有人用），坐着听、指挥、伏案写谱、谢幕鞠躬（`core`）。琴、琴凳、指挥台、书桌、谱板都是代码画的像素道具，颜色全取老伦敦 19 色，这一批一个色没补。老 48 支逐字节不变。
+Eight moves with instruments and music, drawn from the 19 colours without adding one; the 48 older moves stayed byte-identical.
+
+- `piano-playing` 弹琴 · `strings-playing` 拉小提琴 · `bass-playing` 拨低音提琴 · `drums-playing` 打鼓（以上 prop）· `listening-sway` 坐着听 · `conducting` 指挥 · `composing` 伏案写谱 · `bow` 谢幕鞠躬（以上 core）
+- **`beatFrames`（节拍帧）**：有的接入方不放 GIF（GIF 把逐帧延时摊平了），按 bpm 一帧一帧往前走，强拍要落在「爪子刚按进琴键、弓往新方向动的第一帧、勾开弦、棒尖落到鼓面、指挥的拍点、摇到极点」那一帧上。模块写帧号表，`motion.cjs` 读文件那一刻就查（0–frames−1 里从小到大、不重复的整数，可以是空表），manifest 原样带上，和 `stickerFrame` 一个做法；每一支的 `verify` 再按画出来的东西核一遍「就是这几帧」，一帧不多一帧不少。
+- **按拍步进的规矩**：有循环段的按段放 `from`…`to−1`（段末那一帧和段首全等，跳过它，不然每过一次接缝多走一帧）；没分段的放整圈。一拍几帧 = 这一圈的帧数 ÷ 这一圈里的节拍帧个数，每一圈里拍距都是匀的：
+
+| 支 | 这一圈 | 帧数 | 节拍帧 | 一拍几帧 |
+|---|---|---:|---|---:|
+| piano-playing | `soft` 0–19 / `loud` 20–39 | 20 / 20 | 2 7 12 17 / 22 27 32 37 | 5 |
+| drums-playing | `brush` 0–19 / `heavy` 20–39 | 20 / 20 | 2 7 12 17 / 22 27 32 37 | 5 |
+| strings-playing | `long` 0–23 | 24 | 1 13 | 12 |
+| strings-playing | `staccato` 24–43 | 20 | 25 27 29 … 43 | 2 |
+| conducting | `four` 0–19 / `three` 20–34 | 20 / 15 | 3 8 13 18 / 23 28 33 | 5 |
+| conducting | `two` 35–42 | 8 | 37 41 | 4 |
+| bass-playing | 整圈 0–44 | 45 | 4 13 22 31 40 | 9 |
+| listening-sway | 整圈 0–47 | 48 | 12 36 | 快档 24 / 慢档 12 |
+| composing | 整圈 0–44 | 45 | `[]` | 不跟拍，原样循环 |
+| bow | `once` 0–30 → idle | — | 没有这个键 | 放一遍，不跟拍 |
+
+帧间隔 = 60 ÷ bpm ÷ 一拍几帧（秒）。帧是照动作画的，不是照拍子平均分的，一支一支按上表取数，别拿一个全局的「一拍几帧」；每到一拍把当前帧对到下一个节拍帧上，bpm 中途变了，零头也不会越攒越多。
+
+- **`batch`（第几批）**：第一次整包导出时抓到的。原来按文件名读 `states/`，第二批的 bass-playing、bow 排到了第一批的 confused 前面，第一批八支在图集里整行往下挪、manifest 里的图集坐标跟着变——它们自己的 gif 一个字节没变，`git status` 看着也干净，只有逐键比 manifest 才看得出来。现在一批接一批：不写是第一批，第二批写 `batch: 2`，同一批里还按文件名，新的一批永远接在后面。这个键不进 manifest。
+- **groups 按 id 取，别按下标**：`prop` 是这一批第一次有人用的组，`groups` 按 `motion.cjs` 里 `GROUPS` 的顺序排，从 `[core, locomotion, emotion, sticker]` 变成 `[core, locomotion, emotion, prop, sticker]`，`sticker` 从下标 3 挪到 4。没把 `prop` 挪到末尾：以后每多一个组都还会碰上一次，不如把「按 id 取」写成规矩。
+- 两轮复审修的（挑要紧的）：拨低音提琴拨弦的手叠在脸上（同一个 skin，强拍那两帧读成脸边鼓出一块），整组挪到身子外头；握琴颈的手咬进风雪帽的兜帽，整把琴往左挪 5；指挥的两拍段 35–44 分不匀（一拍 4 帧、一拍 5 帧），改成 35–43；指挥棒 70pt 下整根消失，加长一格、右下垫一道 grey 影子；小提琴和帽檐、身子糊成一块棕，琴身描一圈 hatRim、琴头往左上长出一个勾；谢幕鞠躬按胸口的手盖在挎包上，挪到马甲正中；`beatFrames` 的校验放过稀疏数组，改成按下标逐个查。
+- 坐着的两支（弹琴、坐着听）坐同一张小琴凳，指挥站在一个矮指挥台上：整个人离地 10，凳子、台子画在最底的 paper 层，整支登记 `airborne`。眨眼起点各错开：弹琴 / 打鼓 42、坐着听 22、拨低音提琴 27、指挥 31、伏案写谱 12、谢幕鞠躬 34；拉小提琴不另眨（长音本来半眼，顿弓每帧都在动）。
 
 ## v1.1.0 · 四身衣服 · Four Outfits (2026-10-17)
 
